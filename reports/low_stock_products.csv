@@ -1,0 +1,669 @@
+inventory_id,store_id,product_id,stock_quantity,reorder_level,last_restock_date,low_stock_flag,product_name,category,store_name,region
+I0001284,S009,P0084,1,11,2025-10-01,True,Readwell Drawer Organizer,Home & Kitchen,Toronto Mall,Canada
+I0001290,S009,P0090,1,9,2025-07-25,True,Purely Foundation,Beauty,Toronto Mall,Canada
+I0001348,S009,P0148,1,11,2025-01-26,True,Northline Cotton Throw,Home & Kitchen,Toronto Mall,Canada
+I0001325,S009,P0125,3,11,2025-06-26,True,Brightco Water Bottle,Sports,Toronto Mall,Canada
+I0001225,S009,P0025,4,14,2025-03-09,True,Casanova Phone Case,Electronics,Toronto Mall,Canada
+I0001343,S009,P0143,5,29,2025-11-12,True,Brightco Analytics Primer,Books,Toronto Mall,Canada
+I0001216,S009,P0016,6,10,2025-11-05,True,Purely Graphic Tee,Clothing,Toronto Mall,Canada
+I0001298,S009,P0098,6,21,2025-06-03,True,Urbanpeak Wall Clock,Home & Kitchen,Toronto Mall,Canada
+I0001228,S009,P0028,9,14,2025-05-23,True,Novaworks Slim Jeans,Clothing,Toronto Mall,Canada
+I0001267,S009,P0067,9,13,2025-04-22,True,Casanova Hoodie,Clothing,Toronto Mall,Canada
+I0001316,S009,P0116,9,41,2025-11-11,True,Purely Graphic Tee,Clothing,Toronto Mall,Canada
+I0001222,S009,P0022,10,38,2025-02-13,True,Urbanpeak Mixing Bowls,Home & Kitchen,Toronto Mall,Canada
+I0001251,S009,P0051,10,18,2025-06-11,True,Novaworks Moisturizer,Beauty,Toronto Mall,Canada
+I0001246,S009,P0046,12,15,2025-11-29,True,Everfit Basketball,Sports,Toronto Mall,Canada
+I0001320,S009,P0120,15,28,2025-12-01,True,Casanova Young Reader Set,Books,Toronto Mall,Canada
+I0001339,S009,P0139,17,28,2025-11-29,True,Everfit Bluetooth Speaker,Electronics,Toronto Mall,Canada
+I0001327,S009,P0127,18,20,2025-03-06,True,Casanova Mixing Bowls,Home & Kitchen,Toronto Mall,Canada
+I0001305,S009,P0105,19,21,2025-11-30,True,Readwell Sci-Fi Paperback,Books,Toronto Mall,Canada
+I0001242,S009,P0042,20,36,2025-04-20,True,Novaworks Running Cap,Sports,Toronto Mall,Canada
+I0001221,S009,P0021,21,36,2025-09-07,True,Casanova Finance Basics,Books,Toronto Mall,Canada
+I0001236,S009,P0036,22,29,2025-09-17,True,Northline Hiking Backpack,Sports,Toronto Mall,Canada
+I0001313,S009,P0113,23,36,2025-10-19,True,Novaworks Oxford Shirt,Clothing,Toronto Mall,Canada
+I0001323,S009,P0123,23,33,2025-08-20,True,Purely Wireless Earbuds,Electronics,Toronto Mall,Canada
+I0001269,S009,P0069,24,24,2025-08-22,True,Brightco Bluetooth Speaker,Electronics,Toronto Mall,Canada
+I0001274,S009,P0074,24,42,2025-09-19,True,Northline Pantry Bins,Home & Kitchen,Toronto Mall,Canada
+I0001328,S009,P0128,28,41,2025-04-23,True,Everfit Kettlebell,Sports,Toronto Mall,Canada
+I0001270,S009,P0070,29,43,2025-11-19,True,Northline Slim Jeans,Clothing,Toronto Mall,Canada
+I0001220,S009,P0020,30,31,2025-12-26,True,Everfit Wrap Dress,Clothing,Toronto Mall,Canada
+I0001265,S009,P0065,30,38,2025-06-28,True,Urbanpeak Picture Book,Books,Toronto Mall,Canada
+I0001250,S009,P0050,31,31,2025-09-30,True,Urbanpeak Vitamin C Serum,Beauty,Toronto Mall,Canada
+I0001258,S009,P0058,31,36,2025-06-15,True,Urbanpeak Matte Lipstick,Beauty,Toronto Mall,Canada
+I0001268,S009,P0068,32,32,2025-09-27,True,Urbanpeak Laptop Sleeve,Electronics,Toronto Mall,Canada
+I0001254,S009,P0054,33,41,2025-09-21,True,Northline Drawer Organizer,Home & Kitchen,Toronto Mall,Canada
+I0001324,S009,P0124,33,40,2025-05-04,True,Novaworks Historical Fiction,Books,Toronto Mall,Canada
+I0001238,S009,P0038,34,37,2025-12-09,True,Brightco Sneakers,Clothing,Toronto Mall,Canada
+I0001241,S009,P0041,34,40,2025-03-04,True,Northline Vitamin C Serum,Beauty,Toronto Mall,Canada
+I0001344,S009,P0144,34,35,2025-01-09,True,Casanova Moisturizer,Beauty,Toronto Mall,Canada
+I0001215,S009,P0015,35,36,2025-08-03,True,Casanova Wireless Earbuds,Electronics,Toronto Mall,Canada
+I0001230,S009,P0030,35,40,2025-11-19,True,Urbanpeak Table Lamp,Home & Kitchen,Toronto Mall,Canada
+I0001214,S009,P0014,36,39,2025-05-27,True,Casanova Wireless Earbuds,Electronics,Toronto Mall,Canada
+I0001309,S009,P0109,36,38,2025-11-13,True,Novaworks Training Cones,Sports,Toronto Mall,Canada
+I0001227,S009,P0027,38,39,2025-07-14,True,Urbanpeak Wireless Earbuds,Electronics,Toronto Mall,Canada
+I0001259,S009,P0059,38,44,2025-07-22,True,Northline Sneakers,Clothing,Toronto Mall,Canada
+I0001300,S009,P0100,38,40,2025-02-24,True,Readwell Resistance Bands,Sports,Toronto Mall,Canada
+I0001321,S009,P0121,38,39,2025-12-31,True,Novaworks Moisturizer,Beauty,Toronto Mall,Canada
+I0001329,S009,P0129,38,39,2025-10-28,True,Brightco Finance Basics,Books,Toronto Mall,Canada
+I0001201,S009,P0001,39,39,2025-03-21,True,Casanova Basketball,Sports,Toronto Mall,Canada
+I0001318,S009,P0118,39,42,2025-07-08,True,Readwell Pantry Bins,Home & Kitchen,Toronto Mall,Canada
+I0001335,S009,P0135,40,40,2025-02-21,True,Purely Leadership Handbook,Books,Toronto Mall,Canada
+I0001249,S009,P0049,44,44,2025-09-06,True,Novaworks Knife Set,Home & Kitchen,Toronto Mall,Canada
+I0001261,S009,P0061,44,44,2025-08-22,True,Everfit Repair Shampoo,Beauty,Toronto Mall,Canada
+I0001425,S010,P0075,0,9,2025-06-04,True,Novaworks Water Bottle,Sports,Vancouver High Street,Canada
+I0001379,S010,P0029,1,10,2025-04-19,True,Purely Basketball,Sports,Vancouver High Street,Canada
+I0001385,S010,P0035,2,32,2025-04-23,True,Novaworks Mixing Bowls,Home & Kitchen,Vancouver High Street,Canada
+I0001369,S010,P0019,4,11,2025-05-01,True,Purely Matte Lipstick,Beauty,Vancouver High Street,Canada
+I0001389,S010,P0039,5,13,2025-07-31,True,Urbanpeak Finance Basics,Books,Vancouver High Street,Canada
+I0001453,S010,P0103,6,10,2025-01-11,True,Northline Sneakers,Clothing,Vancouver High Street,Canada
+I0001399,S010,P0049,7,21,2025-11-08,True,Novaworks Knife Set,Home & Kitchen,Vancouver High Street,Canada
+I0001450,S010,P0100,7,9,2025-04-27,True,Readwell Resistance Bands,Sports,Vancouver High Street,Canada
+I0001455,S010,P0105,9,11,2025-01-17,True,Readwell Sci-Fi Paperback,Books,Vancouver High Street,Canada
+I0001462,S010,P0112,9,11,2025-09-13,True,Urbanpeak Wireless Earbuds,Electronics,Vancouver High Street,Canada
+I0001367,S010,P0017,10,12,2025-11-15,True,Northline Screen Protector,Electronics,Vancouver High Street,Canada
+I0001381,S010,P0031,10,13,2025-06-29,True,Readwell Graphic Tee,Clothing,Vancouver High Street,Canada
+I0001426,S010,P0076,12,32,2025-01-05,True,Everfit Vitamin C Serum,Beauty,Vancouver High Street,Canada
+I0001492,S010,P0142,12,26,2025-03-10,True,Urbanpeak Hoodie,Clothing,Vancouver High Street,Canada
+I0001446,S010,P0096,17,17,2025-06-20,True,Urbanpeak Soccer Ball,Sports,Vancouver High Street,Canada
+I0001488,S010,P0138,18,20,2025-02-05,True,Purely Hoodie,Clothing,Vancouver High Street,Canada
+I0001365,S010,P0015,28,33,2025-07-26,True,Casanova Wireless Earbuds,Electronics,Vancouver High Street,Canada
+I0001414,S010,P0064,28,34,2025-12-16,True,Brightco Hair Dryer,Beauty,Vancouver High Street,Canada
+I0001440,S010,P0090,28,30,2025-09-07,True,Purely Foundation,Beauty,Vancouver High Street,Canada
+I0001441,S010,P0091,28,38,2025-02-19,True,Brightco Curl Cream,Beauty,Vancouver High Street,Canada
+I0001374,S010,P0024,29,38,2025-06-27,True,Purely Finance Basics,Books,Vancouver High Street,Canada
+I0001393,S010,P0043,29,35,2025-01-22,True,Novaworks Bluetooth Speaker,Electronics,Vancouver High Street,Canada
+I0001395,S010,P0045,29,41,2025-11-20,True,Everfit Drawer Organizer,Home & Kitchen,Vancouver High Street,Canada
+I0001490,S010,P0140,29,35,2025-01-21,True,Northline Training Mat,Sports,Vancouver High Street,Canada
+I0001383,S010,P0033,31,31,2025-12-26,True,Brightco Slim Jeans,Clothing,Vancouver High Street,Canada
+I0001427,S010,P0077,31,41,2025-11-22,True,Casanova Oxford Shirt,Clothing,Vancouver High Street,Canada
+I0001432,S010,P0082,31,32,2025-08-29,True,Urbanpeak Table Lamp,Home & Kitchen,Vancouver High Street,Canada
+I0001470,S010,P0120,31,41,2025-11-24,True,Casanova Young Reader Set,Books,Vancouver High Street,Canada
+I0001416,S010,P0066,33,36,2025-09-12,True,Novaworks Face Cleanser,Beauty,Vancouver High Street,Canada
+I0001482,S010,P0132,34,42,2025-08-17,True,Casanova Performance Jacket,Clothing,Vancouver High Street,Canada
+I0001353,S010,P0003,35,38,2025-12-19,True,Purely Wireless Mouse,Electronics,Vancouver High Street,Canada
+I0001415,S010,P0065,35,41,2025-08-31,True,Urbanpeak Picture Book,Books,Vancouver High Street,Canada
+I0001434,S010,P0084,35,35,2025-01-28,True,Readwell Drawer Organizer,Home & Kitchen,Vancouver High Street,Canada
+I0001411,S010,P0061,36,37,2025-10-15,True,Everfit Repair Shampoo,Beauty,Vancouver High Street,Canada
+I0001396,S010,P0046,37,39,2025-02-18,True,Everfit Basketball,Sports,Vancouver High Street,Canada
+I0001355,S010,P0005,38,41,2025-12-18,True,Northline Phone Case,Electronics,Vancouver High Street,Canada
+I0001474,S010,P0124,38,42,2025-03-02,True,Novaworks Historical Fiction,Books,Vancouver High Street,Canada
+I0001368,S010,P0018,39,42,2025-07-07,True,Urbanpeak Mystery Novel,Books,Vancouver High Street,Canada
+I0001466,S010,P0116,39,41,2025-02-15,True,Purely Graphic Tee,Clothing,Vancouver High Street,Canada
+I0001352,S010,P0002,43,43,2025-09-19,True,Everfit Moisturizer,Beauty,Vancouver High Street,Canada
+I0001419,S010,P0069,43,44,2025-05-15,True,Brightco Bluetooth Speaker,Electronics,Vancouver High Street,Canada
+I0001473,S010,P0123,43,43,2025-10-01,True,Purely Wireless Earbuds,Electronics,Vancouver High Street,Canada
+I0000318,S003,P0018,0,22,2025-01-25,True,Urbanpeak Mystery Novel,Books,Chicago Mall,Midwest
+I0000405,S003,P0105,0,16,2025-01-05,True,Readwell Sci-Fi Paperback,Books,Chicago Mall,Midwest
+I0000429,S003,P0129,3,27,2025-04-23,True,Brightco Finance Basics,Books,Chicago Mall,Midwest
+I0000403,S003,P0103,5,9,2025-09-08,True,Northline Sneakers,Clothing,Chicago Mall,Midwest
+I0000328,S003,P0028,6,17,2025-01-18,True,Novaworks Slim Jeans,Clothing,Chicago Mall,Midwest
+I0000395,S003,P0095,6,11,2025-01-11,True,Everfit Denim Jacket,Clothing,Chicago Mall,Midwest
+I0000390,S003,P0090,7,11,2025-04-11,True,Purely Foundation,Beauty,Chicago Mall,Midwest
+I0000406,S003,P0106,7,34,2025-11-17,True,Northline Mixing Bowls,Home & Kitchen,Chicago Mall,Midwest
+I0000324,S003,P0024,10,15,2025-10-08,True,Purely Finance Basics,Books,Chicago Mall,Midwest
+I0000342,S003,P0042,10,23,2025-01-11,True,Novaworks Running Cap,Sports,Chicago Mall,Midwest
+I0000412,S003,P0112,10,21,2025-05-05,True,Urbanpeak Wireless Earbuds,Electronics,Chicago Mall,Midwest
+I0000426,S003,P0126,12,13,2025-06-17,True,Northline Finance Basics,Books,Chicago Mall,Midwest
+I0000445,S003,P0145,13,19,2025-11-07,True,Northline Repair Shampoo,Beauty,Chicago Mall,Midwest
+I0000363,S003,P0063,16,24,2025-05-26,True,Urbanpeak Screen Protector,Electronics,Chicago Mall,Midwest
+I0000391,S003,P0091,16,29,2025-06-14,True,Brightco Curl Cream,Beauty,Chicago Mall,Midwest
+I0000314,S003,P0014,19,42,2025-09-29,True,Casanova Wireless Earbuds,Electronics,Chicago Mall,Midwest
+I0000356,S003,P0056,22,30,2025-04-07,True,Brightco Screen Protector,Electronics,Chicago Mall,Midwest
+I0000367,S003,P0067,22,27,2025-12-23,True,Casanova Hoodie,Clothing,Chicago Mall,Midwest
+I0000425,S003,P0125,26,37,2025-08-07,True,Brightco Water Bottle,Sports,Chicago Mall,Midwest
+I0000374,S003,P0074,27,44,2025-01-04,True,Northline Pantry Bins,Home & Kitchen,Chicago Mall,Midwest
+I0000335,S003,P0035,28,37,2025-01-25,True,Novaworks Mixing Bowls,Home & Kitchen,Chicago Mall,Midwest
+I0000419,S003,P0119,28,35,2025-02-04,True,Casanova Picture Book,Books,Chicago Mall,Midwest
+I0000379,S003,P0079,29,44,2025-05-22,True,Purely Picture Book,Books,Chicago Mall,Midwest
+I0000399,S003,P0099,29,31,2025-06-19,True,Purely Repair Shampoo,Beauty,Chicago Mall,Midwest
+I0000431,S003,P0131,29,33,2025-10-01,True,Everfit Matte Lipstick,Beauty,Chicago Mall,Midwest
+I0000316,S003,P0016,30,38,2025-05-10,True,Purely Graphic Tee,Clothing,Chicago Mall,Midwest
+I0000320,S003,P0020,30,39,2025-09-23,True,Everfit Wrap Dress,Clothing,Chicago Mall,Midwest
+I0000392,S003,P0092,31,39,2025-11-05,True,Northline Moisturizer,Beauty,Chicago Mall,Midwest
+I0000435,S003,P0135,32,43,2025-04-28,True,Purely Leadership Handbook,Books,Chicago Mall,Midwest
+I0000357,S003,P0057,33,41,2025-05-19,True,Everfit Young Reader Set,Books,Chicago Mall,Midwest
+I0000368,S003,P0068,33,35,2025-12-27,True,Urbanpeak Laptop Sleeve,Electronics,Chicago Mall,Midwest
+I0000388,S003,P0088,33,37,2025-04-22,True,Readwell Historical Fiction,Books,Chicago Mall,Midwest
+I0000418,S003,P0118,33,44,2025-03-25,True,Readwell Pantry Bins,Home & Kitchen,Chicago Mall,Midwest
+I0000414,S003,P0114,34,37,2025-03-19,True,Urbanpeak Denim Jacket,Clothing,Chicago Mall,Midwest
+I0000303,S003,P0003,35,43,2025-04-12,True,Purely Wireless Mouse,Electronics,Chicago Mall,Midwest
+I0000382,S003,P0082,35,38,2025-10-31,True,Urbanpeak Table Lamp,Home & Kitchen,Chicago Mall,Midwest
+I0000408,S003,P0108,35,44,2025-02-03,True,Casanova Kettlebell,Sports,Chicago Mall,Midwest
+I0000411,S003,P0111,35,36,2025-11-15,True,Purely Matte Lipstick,Beauty,Chicago Mall,Midwest
+I0000372,S003,P0072,36,38,2025-10-22,True,Novaworks Mechanical Keyboard,Electronics,Chicago Mall,Midwest
+I0000305,S003,P0005,37,43,2025-04-27,True,Northline Phone Case,Electronics,Chicago Mall,Midwest
+I0000350,S003,P0050,37,43,2025-01-15,True,Urbanpeak Vitamin C Serum,Beauty,Chicago Mall,Midwest
+I0000321,S003,P0021,39,44,2025-11-14,True,Casanova Finance Basics,Books,Chicago Mall,Midwest
+I0000410,S003,P0110,39,39,2025-03-07,True,Urbanpeak Matte Lipstick,Beauty,Chicago Mall,Midwest
+I0000436,S003,P0136,40,43,2025-12-10,True,Novaworks Foundation,Beauty,Chicago Mall,Midwest
+I0000423,S003,P0123,42,42,2025-12-11,True,Purely Wireless Earbuds,Electronics,Chicago Mall,Midwest
+I0000433,S003,P0133,43,43,2025-11-09,True,Novaworks Leadership Handbook,Books,Chicago Mall,Midwest
+I0000482,S004,P0032,0,15,2025-03-16,True,Novaworks Laptop Sleeve,Electronics,Detroit Mall,Midwest
+I0000510,S004,P0060,5,15,2025-05-01,True,Everfit Wireless Earbuds,Electronics,Detroit Mall,Midwest
+I0000528,S004,P0078,5,10,2025-03-02,True,Readwell Training Cones,Sports,Detroit Mall,Midwest
+I0000579,S004,P0129,6,19,2025-06-22,True,Brightco Finance Basics,Books,Detroit Mall,Midwest
+I0000489,S004,P0039,9,9,2025-09-27,True,Urbanpeak Finance Basics,Books,Detroit Mall,Midwest
+I0000562,S004,P0112,10,38,2025-12-16,True,Urbanpeak Wireless Earbuds,Electronics,Detroit Mall,Midwest
+I0000467,S004,P0017,12,32,2025-03-21,True,Northline Screen Protector,Electronics,Detroit Mall,Midwest
+I0000483,S004,P0033,12,22,2025-09-12,True,Brightco Slim Jeans,Clothing,Detroit Mall,Midwest
+I0000545,S004,P0095,15,35,2025-02-25,True,Everfit Denim Jacket,Clothing,Detroit Mall,Midwest
+I0000458,S004,P0008,17,22,2025-12-18,True,Everfit Leadership Handbook,Books,Detroit Mall,Midwest
+I0000552,S004,P0102,20,42,2025-12-20,True,Purely Cotton Throw,Home & Kitchen,Detroit Mall,Midwest
+I0000544,S004,P0094,21,21,2025-07-19,True,Novaworks Picture Book,Books,Detroit Mall,Midwest
+I0000465,S004,P0015,24,40,2025-07-06,True,Casanova Wireless Earbuds,Electronics,Detroit Mall,Midwest
+I0000492,S004,P0042,26,30,2025-08-15,True,Novaworks Running Cap,Sports,Detroit Mall,Midwest
+I0000533,S004,P0083,27,40,2025-05-29,True,Novaworks Matte Lipstick,Beauty,Detroit Mall,Midwest
+I0000587,S004,P0137,28,39,2025-08-28,True,Urbanpeak Fast Charger,Electronics,Detroit Mall,Midwest
+I0000511,S004,P0061,29,36,2025-01-14,True,Everfit Repair Shampoo,Beauty,Detroit Mall,Midwest
+I0000480,S004,P0030,30,32,2025-07-02,True,Urbanpeak Table Lamp,Home & Kitchen,Detroit Mall,Midwest
+I0000487,S004,P0037,30,42,2025-02-02,True,Casanova Mechanical Keyboard,Electronics,Detroit Mall,Midwest
+I0000525,S004,P0075,30,42,2025-02-15,True,Novaworks Water Bottle,Sports,Detroit Mall,Midwest
+I0000538,S004,P0088,31,34,2025-05-01,True,Readwell Historical Fiction,Books,Detroit Mall,Midwest
+I0000549,S004,P0099,31,42,2025-10-12,True,Purely Repair Shampoo,Beauty,Detroit Mall,Midwest
+I0000451,S004,P0001,33,35,2025-12-08,True,Casanova Basketball,Sports,Detroit Mall,Midwest
+I0000531,S004,P0081,33,34,2025-04-05,True,Urbanpeak Wrap Dress,Clothing,Detroit Mall,Midwest
+I0000490,S004,P0040,34,34,2025-04-29,True,Northline Wall Clock,Home & Kitchen,Detroit Mall,Midwest
+I0000504,S004,P0054,36,36,2025-09-19,True,Northline Drawer Organizer,Home & Kitchen,Detroit Mall,Midwest
+I0000590,S004,P0140,36,39,2025-05-24,True,Northline Training Mat,Sports,Detroit Mall,Midwest
+I0000476,S004,P0026,37,43,2025-10-31,True,Novaworks Face Cleanser,Beauty,Detroit Mall,Midwest
+I0000566,S004,P0116,37,40,2025-08-28,True,Purely Graphic Tee,Clothing,Detroit Mall,Midwest
+I0000453,S004,P0003,38,39,2025-07-08,True,Purely Wireless Mouse,Electronics,Detroit Mall,Midwest
+I0000546,S004,P0096,38,44,2025-09-27,True,Urbanpeak Soccer Ball,Sports,Detroit Mall,Midwest
+I0000484,S004,P0034,39,41,2025-12-24,True,Purely Table Lamp,Home & Kitchen,Detroit Mall,Midwest
+I0000488,S004,P0038,39,39,2025-05-17,True,Brightco Sneakers,Clothing,Detroit Mall,Midwest
+I0000563,S004,P0113,40,44,2025-12-13,True,Novaworks Oxford Shirt,Clothing,Detroit Mall,Midwest
+I0000508,S004,P0058,41,43,2025-06-23,True,Urbanpeak Matte Lipstick,Beauty,Detroit Mall,Midwest
+I0000452,S004,P0002,42,44,2025-07-01,True,Everfit Moisturizer,Beauty,Detroit Mall,Midwest
+I0000161,S002,P0011,0,11,2025-03-13,True,Brightco Ceramic Pan,Home & Kitchen,Boston Outlet,Northeast
+I0000198,S002,P0048,1,11,2025-11-04,True,Urbanpeak Yoga Leggings,Clothing,Boston Outlet,Northeast
+I0000228,S002,P0078,5,44,2025-09-16,True,Readwell Training Cones,Sports,Boston Outlet,Northeast
+I0000267,S002,P0117,7,26,2025-04-21,True,Brightco Knife Set,Home & Kitchen,Boston Outlet,Northeast
+I0000263,S002,P0113,9,38,2025-07-01,True,Novaworks Oxford Shirt,Clothing,Boston Outlet,Northeast
+I0000288,S002,P0138,9,13,2025-02-03,True,Purely Hoodie,Clothing,Boston Outlet,Northeast
+I0000188,S002,P0038,12,16,2025-04-30,True,Brightco Sneakers,Clothing,Boston Outlet,Northeast
+I0000258,S002,P0108,12,19,2025-07-09,True,Casanova Kettlebell,Sports,Boston Outlet,Northeast
+I0000298,S002,P0148,15,19,2025-08-18,True,Northline Cotton Throw,Home & Kitchen,Boston Outlet,Northeast
+I0000157,S002,P0007,22,22,2025-11-28,True,Brightco Face Cleanser,Beauty,Boston Outlet,Northeast
+I0000175,S002,P0025,23,27,2025-08-22,True,Casanova Phone Case,Electronics,Boston Outlet,Northeast
+I0000219,S002,P0069,25,38,2025-03-29,True,Brightco Bluetooth Speaker,Electronics,Boston Outlet,Northeast
+I0000257,S002,P0107,26,38,2025-05-03,True,Novaworks Laundry Basket,Home & Kitchen,Boston Outlet,Northeast
+I0000274,S002,P0124,29,33,2025-12-09,True,Novaworks Historical Fiction,Books,Boston Outlet,Northeast
+I0000151,S002,P0001,30,44,2025-06-02,True,Casanova Basketball,Sports,Boston Outlet,Northeast
+I0000259,S002,P0109,30,44,2025-08-09,True,Novaworks Training Cones,Sports,Boston Outlet,Northeast
+I0000186,S002,P0036,31,43,2025-10-05,True,Northline Hiking Backpack,Sports,Boston Outlet,Northeast
+I0000216,S002,P0066,31,36,2025-09-30,True,Novaworks Face Cleanser,Beauty,Boston Outlet,Northeast
+I0000256,S002,P0106,31,41,2025-08-14,True,Northline Mixing Bowls,Home & Kitchen,Boston Outlet,Northeast
+I0000265,S002,P0115,31,31,2025-09-12,True,Everfit Denim Jacket,Clothing,Boston Outlet,Northeast
+I0000197,S002,P0047,32,35,2025-01-15,True,Everfit Pantry Bins,Home & Kitchen,Boston Outlet,Northeast
+I0000244,S002,P0094,32,39,2025-01-19,True,Novaworks Picture Book,Books,Boston Outlet,Northeast
+I0000155,S002,P0005,33,40,2025-05-09,True,Northline Phone Case,Electronics,Boston Outlet,Northeast
+I0000225,S002,P0075,33,40,2025-07-09,True,Novaworks Water Bottle,Sports,Boston Outlet,Northeast
+I0000255,S002,P0105,33,34,2025-08-24,True,Readwell Sci-Fi Paperback,Books,Boston Outlet,Northeast
+I0000178,S002,P0028,34,36,2025-07-08,True,Novaworks Slim Jeans,Clothing,Boston Outlet,Northeast
+I0000232,S002,P0082,34,37,2025-08-07,True,Urbanpeak Table Lamp,Home & Kitchen,Boston Outlet,Northeast
+I0000243,S002,P0093,34,38,2025-09-25,True,Novaworks Sci-Fi Paperback,Books,Boston Outlet,Northeast
+I0000249,S002,P0099,34,34,2025-05-01,True,Purely Repair Shampoo,Beauty,Boston Outlet,Northeast
+I0000252,S002,P0102,34,40,2025-02-10,True,Purely Cotton Throw,Home & Kitchen,Boston Outlet,Northeast
+I0000164,S002,P0014,35,44,2025-05-23,True,Casanova Wireless Earbuds,Electronics,Boston Outlet,Northeast
+I0000182,S002,P0032,35,41,2025-06-05,True,Novaworks Laptop Sleeve,Electronics,Boston Outlet,Northeast
+I0000208,S002,P0058,35,41,2025-12-13,True,Urbanpeak Matte Lipstick,Beauty,Boston Outlet,Northeast
+I0000227,S002,P0077,35,39,2025-02-12,True,Casanova Oxford Shirt,Clothing,Boston Outlet,Northeast
+I0000200,S002,P0050,37,41,2025-03-08,True,Urbanpeak Vitamin C Serum,Beauty,Boston Outlet,Northeast
+I0000280,S002,P0130,37,38,2025-07-25,True,Novaworks Wrap Dress,Clothing,Boston Outlet,Northeast
+I0000240,S002,P0090,38,42,2025-08-10,True,Purely Foundation,Beauty,Boston Outlet,Northeast
+I0000253,S002,P0103,38,40,2025-03-17,True,Northline Sneakers,Clothing,Boston Outlet,Northeast
+I0000281,S002,P0131,38,41,2025-09-19,True,Everfit Matte Lipstick,Beauty,Boston Outlet,Northeast
+I0000181,S002,P0031,39,42,2025-08-08,True,Readwell Graphic Tee,Clothing,Boston Outlet,Northeast
+I0000195,S002,P0045,40,44,2025-08-24,True,Everfit Drawer Organizer,Home & Kitchen,Boston Outlet,Northeast
+I0000213,S002,P0063,41,41,2025-09-30,True,Urbanpeak Screen Protector,Electronics,Boston Outlet,Northeast
+I0000242,S002,P0092,43,44,2025-04-22,True,Northline Moisturizer,Beauty,Boston Outlet,Northeast
+I0000047,S001,P0047,0,9,2025-03-25,True,Everfit Pantry Bins,Home & Kitchen,New York Outlet,Northeast
+I0000085,S001,P0085,0,32,2025-01-31,True,Readwell Hair Dryer,Beauty,New York Outlet,Northeast
+I0000123,S001,P0123,1,36,2025-10-31,True,Purely Wireless Earbuds,Electronics,New York Outlet,Northeast
+I0000133,S001,P0133,2,17,2025-03-26,True,Novaworks Leadership Handbook,Books,New York Outlet,Northeast
+I0000107,S001,P0107,5,9,2025-03-22,True,Novaworks Laundry Basket,Home & Kitchen,New York Outlet,Northeast
+I0000038,S001,P0038,6,24,2025-08-24,True,Brightco Sneakers,Clothing,New York Outlet,Northeast
+I0000093,S001,P0093,7,9,2025-08-04,True,Novaworks Sci-Fi Paperback,Books,New York Outlet,Northeast
+I0000118,S001,P0118,8,19,2025-05-23,True,Readwell Pantry Bins,Home & Kitchen,New York Outlet,Northeast
+I0000025,S001,P0025,9,44,2025-05-11,True,Casanova Phone Case,Electronics,New York Outlet,Northeast
+I0000087,S001,P0087,11,25,2025-08-11,True,Purely Noise Cancelling Headphones,Electronics,New York Outlet,Northeast
+I0000006,S001,P0006,15,16,2025-01-04,True,Urbanpeak Mechanical Keyboard,Electronics,New York Outlet,Northeast
+I0000008,S001,P0008,15,43,2025-06-13,True,Everfit Leadership Handbook,Books,New York Outlet,Northeast
+I0000012,S001,P0012,15,22,2025-03-29,True,Everfit Hoodie,Clothing,New York Outlet,Northeast
+I0000073,S001,P0073,18,35,2025-10-18,True,Novaworks Hair Dryer,Beauty,New York Outlet,Northeast
+I0000135,S001,P0135,19,26,2025-05-29,True,Purely Leadership Handbook,Books,New York Outlet,Northeast
+I0000015,S001,P0015,23,28,2025-03-14,True,Casanova Wireless Earbuds,Electronics,New York Outlet,Northeast
+I0000017,S001,P0017,25,36,2025-09-06,True,Northline Screen Protector,Electronics,New York Outlet,Northeast
+I0000023,S001,P0023,25,44,2025-06-02,True,Urbanpeak Young Reader Set,Books,New York Outlet,Northeast
+I0000044,S001,P0044,25,38,2025-08-03,True,Urbanpeak Laptop Sleeve,Electronics,New York Outlet,Northeast
+I0000034,S001,P0034,26,33,2025-04-12,True,Purely Table Lamp,Home & Kitchen,New York Outlet,Northeast
+I0000052,S001,P0052,27,44,2025-01-03,True,Novaworks Picture Book,Books,New York Outlet,Northeast
+I0000071,S001,P0071,27,41,2025-10-22,True,Brightco Training Cones,Sports,New York Outlet,Northeast
+I0000096,S001,P0096,28,39,2025-10-24,True,Urbanpeak Soccer Ball,Sports,New York Outlet,Northeast
+I0000051,S001,P0051,29,42,2025-03-13,True,Novaworks Moisturizer,Beauty,New York Outlet,Northeast
+I0000063,S001,P0063,29,43,2025-07-29,True,Urbanpeak Screen Protector,Electronics,New York Outlet,Northeast
+I0000031,S001,P0031,32,35,2025-02-14,True,Readwell Graphic Tee,Clothing,New York Outlet,Northeast
+I0000049,S001,P0049,32,39,2025-10-13,True,Novaworks Knife Set,Home & Kitchen,New York Outlet,Northeast
+I0000067,S001,P0067,32,33,2025-03-17,True,Casanova Hoodie,Clothing,New York Outlet,Northeast
+I0000148,S001,P0148,32,40,2025-05-18,True,Northline Cotton Throw,Home & Kitchen,New York Outlet,Northeast
+I0000032,S001,P0032,33,36,2025-03-30,True,Novaworks Laptop Sleeve,Electronics,New York Outlet,Northeast
+I0000100,S001,P0100,33,39,2025-02-04,True,Readwell Resistance Bands,Sports,New York Outlet,Northeast
+I0000117,S001,P0117,33,40,2025-08-28,True,Brightco Knife Set,Home & Kitchen,New York Outlet,Northeast
+I0000124,S001,P0124,33,33,2025-01-16,True,Novaworks Historical Fiction,Books,New York Outlet,Northeast
+I0000142,S001,P0142,33,41,2025-09-04,True,Urbanpeak Hoodie,Clothing,New York Outlet,Northeast
+I0000029,S001,P0029,34,40,2025-10-05,True,Purely Basketball,Sports,New York Outlet,Northeast
+I0000033,S001,P0033,34,37,2025-02-10,True,Brightco Slim Jeans,Clothing,New York Outlet,Northeast
+I0000045,S001,P0045,34,40,2025-11-20,True,Everfit Drawer Organizer,Home & Kitchen,New York Outlet,Northeast
+I0000099,S001,P0099,34,38,2025-12-03,True,Purely Repair Shampoo,Beauty,New York Outlet,Northeast
+I0000104,S001,P0104,34,44,2025-03-14,True,Novaworks Mixing Bowls,Home & Kitchen,New York Outlet,Northeast
+I0000007,S001,P0007,35,41,2025-04-08,True,Brightco Face Cleanser,Beauty,New York Outlet,Northeast
+I0000016,S001,P0016,35,38,2025-01-12,True,Purely Graphic Tee,Clothing,New York Outlet,Northeast
+I0000021,S001,P0021,36,37,2025-06-10,True,Casanova Finance Basics,Books,New York Outlet,Northeast
+I0000027,S001,P0027,36,39,2025-09-07,True,Urbanpeak Wireless Earbuds,Electronics,New York Outlet,Northeast
+I0000028,S001,P0028,36,44,2025-08-21,True,Novaworks Slim Jeans,Clothing,New York Outlet,Northeast
+I0000090,S001,P0090,36,44,2025-06-25,True,Purely Foundation,Beauty,New York Outlet,Northeast
+I0000075,S001,P0075,37,44,2025-10-12,True,Novaworks Water Bottle,Sports,New York Outlet,Northeast
+I0000113,S001,P0113,37,38,2025-09-05,True,Novaworks Oxford Shirt,Clothing,New York Outlet,Northeast
+I0000127,S001,P0127,37,41,2025-06-20,True,Casanova Mixing Bowls,Home & Kitchen,New York Outlet,Northeast
+I0000149,S001,P0149,37,42,2025-12-13,True,Purely Brow Pencil,Beauty,New York Outlet,Northeast
+I0000014,S001,P0014,38,43,2025-08-27,True,Casanova Wireless Earbuds,Electronics,New York Outlet,Northeast
+I0000046,S001,P0046,38,39,2025-06-05,True,Everfit Basketball,Sports,New York Outlet,Northeast
+I0000064,S001,P0064,38,39,2025-02-05,True,Brightco Hair Dryer,Beauty,New York Outlet,Northeast
+I0000102,S001,P0102,38,40,2025-08-14,True,Purely Cotton Throw,Home & Kitchen,New York Outlet,Northeast
+I0000105,S001,P0105,38,42,2025-04-26,True,Readwell Sci-Fi Paperback,Books,New York Outlet,Northeast
+I0000115,S001,P0115,38,40,2025-12-08,True,Everfit Denim Jacket,Clothing,New York Outlet,Northeast
+I0000119,S001,P0119,38,38,2025-05-05,True,Casanova Picture Book,Books,New York Outlet,Northeast
+I0000120,S001,P0120,38,44,2025-10-21,True,Casanova Young Reader Set,Books,New York Outlet,Northeast
+I0000143,S001,P0143,38,44,2025-08-22,True,Brightco Analytics Primer,Books,New York Outlet,Northeast
+I0002123,S015,P0023,0,8,2025-10-11,True,Urbanpeak Young Reader Set,Books,Online Store,Online
+I0002248,S015,P0148,0,18,2025-06-06,True,Northline Cotton Throw,Home & Kitchen,Online Store,Online
+I0002110,S015,P0010,2,18,2025-06-23,True,Northline Sci-Fi Paperback,Books,Online Store,Online
+I0002159,S015,P0059,3,20,2025-08-26,True,Northline Sneakers,Clothing,Online Store,Online
+I0002232,S015,P0132,4,21,2025-07-01,True,Casanova Performance Jacket,Clothing,Online Store,Online
+I0002245,S015,P0145,5,20,2025-10-22,True,Northline Repair Shampoo,Beauty,Online Store,Online
+I0002163,S015,P0063,6,11,2025-11-28,True,Urbanpeak Screen Protector,Electronics,Online Store,Online
+I0002202,S015,P0102,6,13,2025-09-03,True,Purely Cotton Throw,Home & Kitchen,Online Store,Online
+I0002105,S015,P0005,7,27,2025-04-21,True,Northline Phone Case,Electronics,Online Store,Online
+I0002122,S015,P0022,10,13,2025-09-25,True,Urbanpeak Mixing Bowls,Home & Kitchen,Online Store,Online
+I0002221,S015,P0121,11,34,2025-11-23,True,Novaworks Moisturizer,Beauty,Online Store,Online
+I0002138,S015,P0038,12,14,2025-02-15,True,Brightco Sneakers,Clothing,Online Store,Online
+I0002157,S015,P0057,21,29,2025-12-11,True,Everfit Young Reader Set,Books,Online Store,Online
+I0002106,S015,P0006,23,29,2025-04-03,True,Urbanpeak Mechanical Keyboard,Electronics,Online Store,Online
+I0002166,S015,P0066,23,27,2025-12-11,True,Novaworks Face Cleanser,Beauty,Online Store,Online
+I0002170,S015,P0070,26,44,2025-05-02,True,Northline Slim Jeans,Clothing,Online Store,Online
+I0002237,S015,P0137,27,38,2025-05-21,True,Urbanpeak Fast Charger,Electronics,Online Store,Online
+I0002191,S015,P0091,28,29,2025-12-11,True,Brightco Curl Cream,Beauty,Online Store,Online
+I0002101,S015,P0001,29,38,2025-05-14,True,Casanova Basketball,Sports,Online Store,Online
+I0002141,S015,P0041,29,41,2025-11-14,True,Northline Vitamin C Serum,Beauty,Online Store,Online
+I0002145,S015,P0045,29,34,2025-03-30,True,Everfit Drawer Organizer,Home & Kitchen,Online Store,Online
+I0002192,S015,P0092,29,29,2025-11-11,True,Northline Moisturizer,Beauty,Online Store,Online
+I0002126,S015,P0026,30,36,2025-08-01,True,Novaworks Face Cleanser,Beauty,Online Store,Online
+I0002183,S015,P0083,30,40,2025-08-06,True,Novaworks Matte Lipstick,Beauty,Online Store,Online
+I0002246,S015,P0146,30,42,2025-04-05,True,Everfit Resistance Bands,Sports,Online Store,Online
+I0002144,S015,P0044,31,41,2025-11-24,True,Urbanpeak Laptop Sleeve,Electronics,Online Store,Online
+I0002188,S015,P0088,31,43,2025-03-12,True,Readwell Historical Fiction,Books,Online Store,Online
+I0002223,S015,P0123,31,32,2025-09-18,True,Purely Wireless Earbuds,Electronics,Online Store,Online
+I0002186,S015,P0086,32,41,2025-03-22,True,Readwell Wireless Earbuds,Electronics,Online Store,Online
+I0002134,S015,P0034,33,44,2025-10-09,True,Purely Table Lamp,Home & Kitchen,Online Store,Online
+I0002146,S015,P0046,34,39,2025-03-10,True,Everfit Basketball,Sports,Online Store,Online
+I0002234,S015,P0134,34,44,2025-10-01,True,Everfit Wireless Mouse,Electronics,Online Store,Online
+I0002242,S015,P0142,34,40,2025-05-19,True,Urbanpeak Hoodie,Clothing,Online Store,Online
+I0002115,S015,P0015,35,38,2025-07-31,True,Casanova Wireless Earbuds,Electronics,Online Store,Online
+I0002151,S015,P0051,35,39,2025-11-18,True,Novaworks Moisturizer,Beauty,Online Store,Online
+I0002212,S015,P0112,35,36,2025-06-27,True,Urbanpeak Wireless Earbuds,Electronics,Online Store,Online
+I0002178,S015,P0078,37,43,2025-07-03,True,Readwell Training Cones,Sports,Online Store,Online
+I0002215,S015,P0115,37,42,2025-04-15,True,Everfit Denim Jacket,Clothing,Online Store,Online
+I0002152,S015,P0052,40,43,2025-02-01,True,Novaworks Picture Book,Books,Online Store,Online
+I0002175,S015,P0075,40,42,2025-04-03,True,Novaworks Water Bottle,Sports,Online Store,Online
+I0000824,S006,P0074,0,30,2025-08-12,True,Northline Pantry Bins,Home & Kitchen,Atlanta High Street,South
+I0000781,S006,P0031,1,32,2025-10-25,True,Readwell Graphic Tee,Clothing,Atlanta High Street,South
+I0000887,S006,P0137,1,8,2025-10-20,True,Urbanpeak Fast Charger,Electronics,Atlanta High Street,South
+I0000879,S006,P0129,2,9,2025-10-06,True,Brightco Finance Basics,Books,Atlanta High Street,South
+I0000838,S006,P0088,3,23,2025-09-15,True,Readwell Historical Fiction,Books,Atlanta High Street,South
+I0000848,S006,P0098,3,10,2025-11-26,True,Urbanpeak Wall Clock,Home & Kitchen,Atlanta High Street,South
+I0000758,S006,P0008,4,43,2025-10-28,True,Everfit Leadership Handbook,Books,Atlanta High Street,South
+I0000839,S006,P0089,4,22,2025-01-20,True,Northline Fast Charger,Electronics,Atlanta High Street,South
+I0000881,S006,P0131,4,10,2025-08-22,True,Everfit Matte Lipstick,Beauty,Atlanta High Street,South
+I0000751,S006,P0001,5,10,2025-12-23,True,Casanova Basketball,Sports,Atlanta High Street,South
+I0000786,S006,P0036,5,15,2025-01-04,True,Northline Hiking Backpack,Sports,Atlanta High Street,South
+I0000857,S006,P0107,6,41,2025-08-05,True,Novaworks Laundry Basket,Home & Kitchen,Atlanta High Street,South
+I0000875,S006,P0125,8,10,2025-12-20,True,Brightco Water Bottle,Sports,Atlanta High Street,South
+I0000761,S006,P0011,18,31,2025-12-24,True,Brightco Ceramic Pan,Home & Kitchen,Atlanta High Street,South
+I0000806,S006,P0056,19,20,2025-12-30,True,Brightco Screen Protector,Electronics,Atlanta High Street,South
+I0000819,S006,P0069,19,28,2025-02-27,True,Brightco Bluetooth Speaker,Electronics,Atlanta High Street,South
+I0000847,S006,P0097,20,40,2025-02-18,True,Urbanpeak Graphic Tee,Clothing,Atlanta High Street,South
+I0000754,S006,P0004,22,23,2025-04-22,True,Urbanpeak Mystery Novel,Books,Atlanta High Street,South
+I0000898,S006,P0148,25,37,2025-12-09,True,Northline Cotton Throw,Home & Kitchen,Atlanta High Street,South
+I0000855,S006,P0105,27,44,2025-05-01,True,Readwell Sci-Fi Paperback,Books,Atlanta High Street,South
+I0000871,S006,P0121,27,32,2025-06-02,True,Novaworks Moisturizer,Beauty,Atlanta High Street,South
+I0000780,S006,P0030,28,35,2025-04-16,True,Urbanpeak Table Lamp,Home & Kitchen,Atlanta High Street,South
+I0000816,S006,P0066,28,34,2025-01-14,True,Novaworks Face Cleanser,Beauty,Atlanta High Street,South
+I0000841,S006,P0091,28,33,2025-09-27,True,Brightco Curl Cream,Beauty,Atlanta High Street,South
+I0000866,S006,P0116,28,32,2025-01-07,True,Purely Graphic Tee,Clothing,Atlanta High Street,South
+I0000794,S006,P0044,29,39,2025-10-30,True,Urbanpeak Laptop Sleeve,Electronics,Atlanta High Street,South
+I0000763,S006,P0013,30,42,2025-06-19,True,Northline Resistance Bands,Sports,Atlanta High Street,South
+I0000770,S006,P0020,32,37,2025-07-31,True,Everfit Wrap Dress,Clothing,Atlanta High Street,South
+I0000865,S006,P0115,32,37,2025-01-25,True,Everfit Denim Jacket,Clothing,Atlanta High Street,South
+I0000896,S006,P0146,32,36,2025-04-21,True,Everfit Resistance Bands,Sports,Atlanta High Street,South
+I0000834,S006,P0084,33,39,2025-11-06,True,Readwell Drawer Organizer,Home & Kitchen,Atlanta High Street,South
+I0000867,S006,P0117,34,39,2025-01-21,True,Brightco Knife Set,Home & Kitchen,Atlanta High Street,South
+I0000755,S006,P0005,35,35,2025-11-08,True,Northline Phone Case,Electronics,Atlanta High Street,South
+I0000868,S006,P0118,36,41,2025-06-18,True,Readwell Pantry Bins,Home & Kitchen,Atlanta High Street,South
+I0000756,S006,P0006,37,42,2025-07-07,True,Urbanpeak Mechanical Keyboard,Electronics,Atlanta High Street,South
+I0000772,S006,P0022,37,37,2025-06-13,True,Urbanpeak Mixing Bowls,Home & Kitchen,Atlanta High Street,South
+I0000872,S006,P0122,37,38,2025-12-21,True,Everfit Curl Cream,Beauty,Atlanta High Street,South
+I0000890,S006,P0140,37,43,2025-12-05,True,Northline Training Mat,Sports,Atlanta High Street,South
+I0000883,S006,P0133,38,40,2025-09-06,True,Novaworks Leadership Handbook,Books,Atlanta High Street,South
+I0000891,S006,P0141,38,43,2025-05-24,True,Novaworks Sci-Fi Paperback,Books,Atlanta High Street,South
+I0000899,S006,P0149,39,43,2025-09-12,True,Purely Brow Pencil,Beauty,Atlanta High Street,South
+I0000845,S006,P0095,40,44,2025-04-18,True,Everfit Denim Jacket,Clothing,Atlanta High Street,South
+I0001916,S013,P0116,0,20,2025-10-21,True,Purely Graphic Tee,Clothing,Phoenix Mall,Southwest
+I0001914,S013,P0114,3,9,2025-06-06,True,Urbanpeak Denim Jacket,Clothing,Phoenix Mall,Southwest
+I0001919,S013,P0119,3,40,2025-07-25,True,Casanova Picture Book,Books,Phoenix Mall,Southwest
+I0001807,S013,P0007,5,14,2025-03-04,True,Brightco Face Cleanser,Beauty,Phoenix Mall,Southwest
+I0001873,S013,P0073,5,37,2025-02-17,True,Novaworks Hair Dryer,Beauty,Phoenix Mall,Southwest
+I0001918,S013,P0118,7,11,2025-02-10,True,Readwell Pantry Bins,Home & Kitchen,Phoenix Mall,Southwest
+I0001854,S013,P0054,9,18,2025-08-23,True,Northline Drawer Organizer,Home & Kitchen,Phoenix Mall,Southwest
+I0001887,S013,P0087,9,12,2025-12-08,True,Purely Noise Cancelling Headphones,Electronics,Phoenix Mall,Southwest
+I0001808,S013,P0008,13,24,2025-10-27,True,Everfit Leadership Handbook,Books,Phoenix Mall,Southwest
+I0001840,S013,P0040,16,35,2025-10-28,True,Northline Wall Clock,Home & Kitchen,Phoenix Mall,Southwest
+I0001831,S013,P0031,18,39,2025-04-14,True,Readwell Graphic Tee,Clothing,Phoenix Mall,Southwest
+I0001852,S013,P0052,18,26,2025-06-12,True,Novaworks Picture Book,Books,Phoenix Mall,Southwest
+I0001884,S013,P0084,18,30,2025-01-28,True,Readwell Drawer Organizer,Home & Kitchen,Phoenix Mall,Southwest
+I0001816,S013,P0016,24,43,2025-06-05,True,Purely Graphic Tee,Clothing,Phoenix Mall,Southwest
+I0001833,S013,P0033,24,32,2025-07-22,True,Brightco Slim Jeans,Clothing,Phoenix Mall,Southwest
+I0001835,S013,P0035,25,28,2025-10-22,True,Novaworks Mixing Bowls,Home & Kitchen,Phoenix Mall,Southwest
+I0001856,S013,P0056,25,41,2025-01-20,True,Brightco Screen Protector,Electronics,Phoenix Mall,Southwest
+I0001909,S013,P0109,25,44,2025-09-26,True,Novaworks Training Cones,Sports,Phoenix Mall,Southwest
+I0001898,S013,P0098,27,31,2025-05-31,True,Urbanpeak Wall Clock,Home & Kitchen,Phoenix Mall,Southwest
+I0001931,S013,P0131,27,31,2025-04-18,True,Everfit Matte Lipstick,Beauty,Phoenix Mall,Southwest
+I0001883,S013,P0083,29,36,2025-12-18,True,Novaworks Matte Lipstick,Beauty,Phoenix Mall,Southwest
+I0001934,S013,P0134,31,44,2025-06-16,True,Everfit Wireless Mouse,Electronics,Phoenix Mall,Southwest
+I0001890,S013,P0090,32,34,2025-06-28,True,Purely Foundation,Beauty,Phoenix Mall,Southwest
+I0001924,S013,P0124,32,33,2025-12-25,True,Novaworks Historical Fiction,Books,Phoenix Mall,Southwest
+I0001888,S013,P0088,33,34,2025-10-15,True,Readwell Historical Fiction,Books,Phoenix Mall,Southwest
+I0001853,S013,P0053,34,37,2025-02-18,True,Northline Noise Cancelling Headphones,Electronics,Phoenix Mall,Southwest
+I0001927,S013,P0127,34,40,2025-07-04,True,Casanova Mixing Bowls,Home & Kitchen,Phoenix Mall,Southwest
+I0001948,S013,P0148,34,41,2025-05-24,True,Northline Cotton Throw,Home & Kitchen,Phoenix Mall,Southwest
+I0001885,S013,P0085,35,35,2025-06-08,True,Readwell Hair Dryer,Beauty,Phoenix Mall,Southwest
+I0001901,S013,P0101,35,38,2025-03-05,True,Northline Ceramic Pan,Home & Kitchen,Phoenix Mall,Southwest
+I0001933,S013,P0133,35,40,2025-10-03,True,Novaworks Leadership Handbook,Books,Phoenix Mall,Southwest
+I0001849,S013,P0049,36,42,2025-07-23,True,Novaworks Knife Set,Home & Kitchen,Phoenix Mall,Southwest
+I0001806,S013,P0006,37,39,2025-02-17,True,Urbanpeak Mechanical Keyboard,Electronics,Phoenix Mall,Southwest
+I0001815,S013,P0015,37,38,2025-07-26,True,Casanova Wireless Earbuds,Electronics,Phoenix Mall,Southwest
+I0001860,S013,P0060,40,43,2025-09-17,True,Everfit Wireless Earbuds,Electronics,Phoenix Mall,Southwest
+I0001881,S013,P0081,40,42,2025-10-26,True,Urbanpeak Wrap Dress,Clothing,Phoenix Mall,Southwest
+I0001897,S013,P0097,41,42,2025-03-24,True,Urbanpeak Graphic Tee,Clothing,Phoenix Mall,Southwest
+I0001908,S013,P0108,41,42,2025-04-04,True,Casanova Kettlebell,Sports,Phoenix Mall,Southwest
+I0001939,S013,P0139,41,41,2025-05-10,True,Everfit Bluetooth Speaker,Electronics,Phoenix Mall,Southwest
+I0001949,S013,P0149,41,43,2025-07-17,True,Purely Brow Pencil,Beauty,Phoenix Mall,Southwest
+I0001578,S011,P0078,0,34,2025-09-26,True,Readwell Training Cones,Sports,London Mall,Uk
+I0001502,S011,P0002,1,16,2025-01-02,True,Everfit Moisturizer,Beauty,London Mall,Uk
+I0001616,S011,P0116,1,28,2025-12-12,True,Purely Graphic Tee,Clothing,London Mall,Uk
+I0001526,S011,P0026,6,8,2025-11-12,True,Novaworks Face Cleanser,Beauty,London Mall,Uk
+I0001537,S011,P0037,6,16,2025-02-28,True,Casanova Mechanical Keyboard,Electronics,London Mall,Uk
+I0001545,S011,P0045,8,27,2025-10-29,True,Everfit Drawer Organizer,Home & Kitchen,London Mall,Uk
+I0001637,S011,P0137,8,14,2025-07-29,True,Urbanpeak Fast Charger,Electronics,London Mall,Uk
+I0001525,S011,P0025,9,24,2025-07-03,True,Casanova Phone Case,Electronics,London Mall,Uk
+I0001569,S011,P0069,10,14,2025-05-01,True,Brightco Bluetooth Speaker,Electronics,London Mall,Uk
+I0001552,S011,P0052,13,29,2025-06-25,True,Novaworks Picture Book,Books,London Mall,Uk
+I0001547,S011,P0047,15,33,2025-03-12,True,Everfit Pantry Bins,Home & Kitchen,London Mall,Uk
+I0001543,S011,P0043,16,19,2025-10-01,True,Novaworks Bluetooth Speaker,Electronics,London Mall,Uk
+I0001560,S011,P0060,20,32,2025-12-04,True,Everfit Wireless Earbuds,Electronics,London Mall,Uk
+I0001523,S011,P0023,21,28,2025-07-10,True,Urbanpeak Young Reader Set,Books,London Mall,Uk
+I0001599,S011,P0099,22,32,2025-03-22,True,Purely Repair Shampoo,Beauty,London Mall,Uk
+I0001515,S011,P0015,24,40,2025-04-05,True,Casanova Wireless Earbuds,Electronics,London Mall,Uk
+I0001530,S011,P0030,24,36,2025-05-11,True,Urbanpeak Table Lamp,Home & Kitchen,London Mall,Uk
+I0001568,S011,P0068,25,39,2025-11-04,True,Urbanpeak Laptop Sleeve,Electronics,London Mall,Uk
+I0001620,S011,P0120,27,41,2025-04-24,True,Casanova Young Reader Set,Books,London Mall,Uk
+I0001554,S011,P0054,28,42,2025-06-02,True,Northline Drawer Organizer,Home & Kitchen,London Mall,Uk
+I0001556,S011,P0056,28,39,2025-12-10,True,Brightco Screen Protector,Electronics,London Mall,Uk
+I0001550,S011,P0050,30,35,2025-09-19,True,Urbanpeak Vitamin C Serum,Beauty,London Mall,Uk
+I0001622,S011,P0122,30,43,2025-12-01,True,Everfit Curl Cream,Beauty,London Mall,Uk
+I0001630,S011,P0130,30,31,2025-12-13,True,Novaworks Wrap Dress,Clothing,London Mall,Uk
+I0001601,S011,P0101,31,38,2025-10-26,True,Northline Ceramic Pan,Home & Kitchen,London Mall,Uk
+I0001635,S011,P0135,31,41,2025-09-19,True,Purely Leadership Handbook,Books,London Mall,Uk
+I0001551,S011,P0051,32,33,2025-10-25,True,Novaworks Moisturizer,Beauty,London Mall,Uk
+I0001565,S011,P0065,32,33,2025-09-22,True,Urbanpeak Picture Book,Books,London Mall,Uk
+I0001579,S011,P0079,32,44,2025-08-10,True,Purely Picture Book,Books,London Mall,Uk
+I0001641,S011,P0141,32,37,2025-12-27,True,Novaworks Sci-Fi Paperback,Books,London Mall,Uk
+I0001511,S011,P0011,33,37,2025-02-28,True,Brightco Ceramic Pan,Home & Kitchen,London Mall,Uk
+I0001535,S011,P0035,33,40,2025-10-01,True,Novaworks Mixing Bowls,Home & Kitchen,London Mall,Uk
+I0001617,S011,P0117,33,44,2025-11-24,True,Brightco Knife Set,Home & Kitchen,London Mall,Uk
+I0001624,S011,P0124,33,41,2025-08-30,True,Novaworks Historical Fiction,Books,London Mall,Uk
+I0001504,S011,P0004,34,39,2025-02-19,True,Urbanpeak Mystery Novel,Books,London Mall,Uk
+I0001544,S011,P0044,34,36,2025-07-21,True,Urbanpeak Laptop Sleeve,Electronics,London Mall,Uk
+I0001581,S011,P0081,35,37,2025-12-13,True,Urbanpeak Wrap Dress,Clothing,London Mall,Uk
+I0001629,S011,P0129,35,40,2025-08-06,True,Brightco Finance Basics,Books,London Mall,Uk
+I0001606,S011,P0106,36,38,2025-06-08,True,Northline Mixing Bowls,Home & Kitchen,London Mall,Uk
+I0001611,S011,P0111,36,40,2025-10-27,True,Purely Matte Lipstick,Beauty,London Mall,Uk
+I0001542,S011,P0042,37,41,2025-03-20,True,Novaworks Running Cap,Sports,London Mall,Uk
+I0001546,S011,P0046,37,37,2025-08-23,True,Everfit Basketball,Sports,London Mall,Uk
+I0001627,S011,P0127,37,39,2025-06-01,True,Casanova Mixing Bowls,Home & Kitchen,London Mall,Uk
+I0001540,S011,P0040,40,41,2025-03-23,True,Northline Wall Clock,Home & Kitchen,London Mall,Uk
+I0001557,S011,P0057,40,41,2025-05-20,True,Everfit Young Reader Set,Books,London Mall,Uk
+I0001538,S011,P0038,41,42,2025-12-21,True,Brightco Sneakers,Clothing,London Mall,Uk
+I0001571,S011,P0071,41,44,2025-11-29,True,Brightco Training Cones,Sports,London Mall,Uk
+I0001573,S011,P0073,41,44,2025-03-27,True,Novaworks Hair Dryer,Beauty,London Mall,Uk
+I0001634,S011,P0134,41,43,2025-10-13,True,Everfit Wireless Mouse,Electronics,London Mall,Uk
+I0001521,S011,P0021,42,43,2025-04-24,True,Casanova Finance Basics,Books,London Mall,Uk
+I0001632,S011,P0132,42,42,2025-02-01,True,Casanova Performance Jacket,Clothing,London Mall,Uk
+I0001654,S012,P0004,0,16,2025-07-08,True,Urbanpeak Mystery Novel,Books,Manchester High Street,Uk
+I0001721,S012,P0071,0,33,2025-09-08,True,Brightco Training Cones,Sports,Manchester High Street,Uk
+I0001705,S012,P0055,1,44,2025-01-23,True,Northline Finance Basics,Books,Manchester High Street,Uk
+I0001794,S012,P0144,1,14,2025-05-16,True,Casanova Moisturizer,Beauty,Manchester High Street,Uk
+I0001665,S012,P0015,2,35,2025-10-14,True,Casanova Wireless Earbuds,Electronics,Manchester High Street,Uk
+I0001691,S012,P0041,2,8,2025-02-07,True,Northline Vitamin C Serum,Beauty,Manchester High Street,Uk
+I0001695,S012,P0045,3,36,2025-10-21,True,Everfit Drawer Organizer,Home & Kitchen,Manchester High Street,Uk
+I0001770,S012,P0120,5,8,2025-02-04,True,Casanova Young Reader Set,Books,Manchester High Street,Uk
+I0001750,S012,P0100,9,15,2025-08-08,True,Readwell Resistance Bands,Sports,Manchester High Street,Uk
+I0001671,S012,P0021,11,14,2025-11-04,True,Casanova Finance Basics,Books,Manchester High Street,Uk
+I0001710,S012,P0060,12,16,2025-06-15,True,Everfit Wireless Earbuds,Electronics,Manchester High Street,Uk
+I0001731,S012,P0081,14,39,2025-04-22,True,Urbanpeak Wrap Dress,Clothing,Manchester High Street,Uk
+I0001743,S012,P0093,14,15,2025-01-24,True,Novaworks Sci-Fi Paperback,Books,Manchester High Street,Uk
+I0001682,S012,P0032,16,18,2025-11-30,True,Novaworks Laptop Sleeve,Electronics,Manchester High Street,Uk
+I0001658,S012,P0008,17,17,2025-11-21,True,Everfit Leadership Handbook,Books,Manchester High Street,Uk
+I0001711,S012,P0061,18,18,2025-09-27,True,Everfit Repair Shampoo,Beauty,Manchester High Street,Uk
+I0001760,S012,P0110,25,29,2025-07-02,True,Urbanpeak Matte Lipstick,Beauty,Manchester High Street,Uk
+I0001777,S012,P0127,25,25,2025-11-29,True,Casanova Mixing Bowls,Home & Kitchen,Manchester High Street,Uk
+I0001746,S012,P0096,27,36,2025-08-31,True,Urbanpeak Soccer Ball,Sports,Manchester High Street,Uk
+I0001657,S012,P0007,28,30,2025-06-20,True,Brightco Face Cleanser,Beauty,Manchester High Street,Uk
+I0001693,S012,P0043,28,37,2025-11-29,True,Novaworks Bluetooth Speaker,Electronics,Manchester High Street,Uk
+I0001771,S012,P0121,28,35,2025-09-04,True,Novaworks Moisturizer,Beauty,Manchester High Street,Uk
+I0001782,S012,P0132,28,36,2025-05-09,True,Casanova Performance Jacket,Clothing,Manchester High Street,Uk
+I0001790,S012,P0140,28,44,2025-05-31,True,Northline Training Mat,Sports,Manchester High Street,Uk
+I0001732,S012,P0082,29,30,2025-07-02,True,Urbanpeak Table Lamp,Home & Kitchen,Manchester High Street,Uk
+I0001747,S012,P0097,29,38,2025-10-22,True,Urbanpeak Graphic Tee,Clothing,Manchester High Street,Uk
+I0001725,S012,P0075,30,41,2025-06-21,True,Novaworks Water Bottle,Sports,Manchester High Street,Uk
+I0001784,S012,P0134,30,37,2025-05-16,True,Everfit Wireless Mouse,Electronics,Manchester High Street,Uk
+I0001748,S012,P0098,31,41,2025-06-03,True,Urbanpeak Wall Clock,Home & Kitchen,Manchester High Street,Uk
+I0001765,S012,P0115,31,43,2025-02-12,True,Everfit Denim Jacket,Clothing,Manchester High Street,Uk
+I0001772,S012,P0122,31,40,2025-02-10,True,Everfit Curl Cream,Beauty,Manchester High Street,Uk
+I0001759,S012,P0109,32,37,2025-02-22,True,Novaworks Training Cones,Sports,Manchester High Street,Uk
+I0001799,S012,P0149,32,41,2025-07-13,True,Purely Brow Pencil,Beauty,Manchester High Street,Uk
+I0001727,S012,P0077,33,35,2025-03-09,True,Casanova Oxford Shirt,Clothing,Manchester High Street,Uk
+I0001761,S012,P0111,33,39,2025-02-09,True,Purely Matte Lipstick,Beauty,Manchester High Street,Uk
+I0001667,S012,P0017,34,35,2025-04-26,True,Northline Screen Protector,Electronics,Manchester High Street,Uk
+I0001739,S012,P0089,34,41,2025-10-12,True,Northline Fast Charger,Electronics,Manchester High Street,Uk
+I0001660,S012,P0010,36,43,2025-12-26,True,Northline Sci-Fi Paperback,Books,Manchester High Street,Uk
+I0001702,S012,P0052,37,42,2025-07-10,True,Novaworks Picture Book,Books,Manchester High Street,Uk
+I0001733,S012,P0083,37,42,2025-11-30,True,Novaworks Matte Lipstick,Beauty,Manchester High Street,Uk
+I0001791,S012,P0141,37,39,2025-02-04,True,Novaworks Sci-Fi Paperback,Books,Manchester High Street,Uk
+I0001796,S012,P0146,37,43,2025-04-01,True,Everfit Resistance Bands,Sports,Manchester High Street,Uk
+I0001763,S012,P0113,38,42,2025-08-12,True,Novaworks Oxford Shirt,Clothing,Manchester High Street,Uk
+I0001656,S012,P0006,39,40,2025-04-19,True,Urbanpeak Mechanical Keyboard,Electronics,Manchester High Street,Uk
+I0001696,S012,P0046,39,44,2025-03-31,True,Everfit Basketball,Sports,Manchester High Street,Uk
+I0001753,S012,P0103,39,42,2025-02-20,True,Northline Sneakers,Clothing,Manchester High Street,Uk
+I0001781,S012,P0131,39,41,2025-11-11,True,Everfit Matte Lipstick,Beauty,Manchester High Street,Uk
+I0001717,S012,P0067,44,44,2025-06-26,True,Casanova Hoodie,Clothing,Manchester High Street,Uk
+I0000649,S005,P0049,0,10,2025-06-23,True,Novaworks Knife Set,Home & Kitchen,Dallas High Street,Unknown
+I0000672,S005,P0072,1,9,2025-08-04,True,Novaworks Mechanical Keyboard,Electronics,Dallas High Street,Unknown
+I0000629,S005,P0029,2,20,2025-03-20,True,Purely Basketball,Sports,Dallas High Street,Unknown
+I0000714,S005,P0114,2,43,2025-05-03,True,Urbanpeak Denim Jacket,Clothing,Dallas High Street,Unknown
+I0000671,S005,P0071,3,43,2025-12-11,True,Brightco Training Cones,Sports,Dallas High Street,Unknown
+I0000738,S005,P0138,3,41,2025-10-21,True,Purely Hoodie,Clothing,Dallas High Street,Unknown
+I0000724,S005,P0124,4,11,2025-11-03,True,Novaworks Historical Fiction,Books,Dallas High Street,Unknown
+I0000707,S005,P0107,5,24,2025-10-23,True,Novaworks Laundry Basket,Home & Kitchen,Dallas High Street,Unknown
+I0000681,S005,P0081,7,8,2025-10-27,True,Urbanpeak Wrap Dress,Clothing,Dallas High Street,Unknown
+I0000723,S005,P0123,7,18,2025-05-20,True,Purely Wireless Earbuds,Electronics,Dallas High Street,Unknown
+I0000665,S005,P0065,15,25,2025-11-28,True,Urbanpeak Picture Book,Books,Dallas High Street,Unknown
+I0000697,S005,P0097,16,25,2025-09-27,True,Urbanpeak Graphic Tee,Clothing,Dallas High Street,Unknown
+I0000619,S005,P0019,17,23,2025-07-25,True,Purely Matte Lipstick,Beauty,Dallas High Street,Unknown
+I0000660,S005,P0060,17,29,2025-07-19,True,Everfit Wireless Earbuds,Electronics,Dallas High Street,Unknown
+I0000663,S005,P0063,18,20,2025-08-09,True,Urbanpeak Screen Protector,Electronics,Dallas High Street,Unknown
+I0000734,S005,P0134,20,33,2025-08-13,True,Everfit Wireless Mouse,Electronics,Dallas High Street,Unknown
+I0000639,S005,P0039,21,37,2025-10-09,True,Urbanpeak Finance Basics,Books,Dallas High Street,Unknown
+I0000744,S005,P0144,21,41,2025-09-24,True,Casanova Moisturizer,Beauty,Dallas High Street,Unknown
+I0000691,S005,P0091,22,23,2025-01-15,True,Brightco Curl Cream,Beauty,Dallas High Street,Unknown
+I0000630,S005,P0030,24,30,2025-10-27,True,Urbanpeak Table Lamp,Home & Kitchen,Dallas High Street,Unknown
+I0000664,S005,P0064,27,42,2025-12-21,True,Brightco Hair Dryer,Beauty,Dallas High Street,Unknown
+I0000745,S005,P0145,27,36,2025-11-16,True,Northline Repair Shampoo,Beauty,Dallas High Street,Unknown
+I0000710,S005,P0110,29,35,2025-09-03,True,Urbanpeak Matte Lipstick,Beauty,Dallas High Street,Unknown
+I0000720,S005,P0120,30,35,2025-04-02,True,Casanova Young Reader Set,Books,Dallas High Street,Unknown
+I0000658,S005,P0058,31,41,2025-01-05,True,Urbanpeak Matte Lipstick,Beauty,Dallas High Street,Unknown
+I0000642,S005,P0042,32,44,2025-06-30,True,Novaworks Running Cap,Sports,Dallas High Street,Unknown
+I0000698,S005,P0098,32,44,2025-04-06,True,Urbanpeak Wall Clock,Home & Kitchen,Dallas High Street,Unknown
+I0000605,S005,P0005,33,34,2025-12-06,True,Northline Phone Case,Electronics,Dallas High Street,Unknown
+I0000611,S005,P0011,33,44,2025-04-15,True,Brightco Ceramic Pan,Home & Kitchen,Dallas High Street,Unknown
+I0000604,S005,P0004,34,41,2025-04-22,True,Urbanpeak Mystery Novel,Books,Dallas High Street,Unknown
+I0000715,S005,P0115,34,42,2025-10-14,True,Everfit Denim Jacket,Clothing,Dallas High Street,Unknown
+I0000711,S005,P0111,35,36,2025-08-08,True,Purely Matte Lipstick,Beauty,Dallas High Street,Unknown
+I0000743,S005,P0143,36,41,2025-06-13,True,Brightco Analytics Primer,Books,Dallas High Street,Unknown
+I0000635,S005,P0035,37,43,2025-08-27,True,Novaworks Mixing Bowls,Home & Kitchen,Dallas High Street,Unknown
+I0000618,S005,P0018,38,40,2025-10-12,True,Urbanpeak Mystery Novel,Books,Dallas High Street,Unknown
+I0000628,S005,P0028,38,44,2025-01-18,True,Novaworks Slim Jeans,Clothing,Dallas High Street,Unknown
+I0000668,S005,P0068,39,44,2025-06-17,True,Urbanpeak Laptop Sleeve,Electronics,Dallas High Street,Unknown
+I0000615,S005,P0015,40,40,2025-08-04,True,Casanova Wireless Earbuds,Electronics,Dallas High Street,Unknown
+I0000727,S005,P0127,40,44,2025-02-26,True,Casanova Mixing Bowls,Home & Kitchen,Dallas High Street,Unknown
+I0000602,S005,P0002,41,44,2025-03-23,True,Everfit Moisturizer,Beauty,Dallas High Street,Unknown
+I0000684,S005,P0084,41,44,2025-04-29,True,Readwell Drawer Organizer,Home & Kitchen,Dallas High Street,Unknown
+I0000674,S005,P0074,42,42,2025-05-17,True,Northline Pantry Bins,Home & Kitchen,Dallas High Street,Unknown
+I0000702,S005,P0102,42,44,2025-03-24,True,Purely Cotton Throw,Home & Kitchen,Dallas High Street,Unknown
+I0001979,S014,P0029,1,11,2025-07-02,True,Purely Basketball,Sports,Denver Outlet,West
+I0001985,S014,P0035,1,9,2025-09-15,True,Novaworks Mixing Bowls,Home & Kitchen,Denver Outlet,West
+I0001987,S014,P0037,2,28,2025-08-03,True,Casanova Mechanical Keyboard,Electronics,Denver Outlet,West
+I0002017,S014,P0067,2,34,2025-01-25,True,Casanova Hoodie,Clothing,Denver Outlet,West
+I0001971,S014,P0021,3,19,2025-02-18,True,Casanova Finance Basics,Books,Denver Outlet,West
+I0002077,S014,P0127,3,27,2025-09-03,True,Casanova Mixing Bowls,Home & Kitchen,Denver Outlet,West
+I0002042,S014,P0092,9,11,2025-03-26,True,Northline Moisturizer,Beauty,Denver Outlet,West
+I0002075,S014,P0125,9,11,2025-08-20,True,Brightco Water Bottle,Sports,Denver Outlet,West
+I0002076,S014,P0126,10,28,2025-05-05,True,Northline Finance Basics,Books,Denver Outlet,West
+I0001998,S014,P0048,12,23,2025-05-31,True,Urbanpeak Yoga Leggings,Clothing,Denver Outlet,West
+I0002053,S014,P0103,13,31,2025-11-22,True,Northline Sneakers,Clothing,Denver Outlet,West
+I0002012,S014,P0062,14,35,2025-09-02,True,Urbanpeak Analytics Primer,Books,Denver Outlet,West
+I0002074,S014,P0124,16,24,2025-11-14,True,Novaworks Historical Fiction,Books,Denver Outlet,West
+I0002071,S014,P0121,17,22,2025-12-04,True,Novaworks Moisturizer,Beauty,Denver Outlet,West
+I0002087,S014,P0137,18,27,2025-08-08,True,Urbanpeak Fast Charger,Electronics,Denver Outlet,West
+I0002003,S014,P0053,19,36,2025-03-17,True,Northline Noise Cancelling Headphones,Electronics,Denver Outlet,West
+I0001975,S014,P0025,22,39,2025-02-11,True,Casanova Phone Case,Electronics,Denver Outlet,West
+I0002079,S014,P0129,29,31,2025-12-23,True,Brightco Finance Basics,Books,Denver Outlet,West
+I0001954,S014,P0004,30,44,2025-10-28,True,Urbanpeak Mystery Novel,Books,Denver Outlet,West
+I0002006,S014,P0056,30,30,2025-03-24,True,Brightco Screen Protector,Electronics,Denver Outlet,West
+I0002040,S014,P0090,30,44,2025-12-19,True,Purely Foundation,Beauty,Denver Outlet,West
+I0002028,S014,P0078,31,41,2025-02-16,True,Readwell Training Cones,Sports,Denver Outlet,West
+I0002070,S014,P0120,31,32,2025-05-13,True,Casanova Young Reader Set,Books,Denver Outlet,West
+I0001951,S014,P0001,32,33,2025-04-26,True,Casanova Basketball,Sports,Denver Outlet,West
+I0001967,S014,P0017,32,43,2025-07-01,True,Northline Screen Protector,Electronics,Denver Outlet,West
+I0001996,S014,P0046,32,39,2025-12-19,True,Everfit Basketball,Sports,Denver Outlet,West
+I0002025,S014,P0075,32,43,2025-04-23,True,Novaworks Water Bottle,Sports,Denver Outlet,West
+I0002047,S014,P0097,32,40,2025-02-19,True,Urbanpeak Graphic Tee,Clothing,Denver Outlet,West
+I0002078,S014,P0128,32,34,2025-05-28,True,Everfit Kettlebell,Sports,Denver Outlet,West
+I0002100,S014,P0150,32,32,2025-04-07,True,Casanova Brow Pencil,Beauty,Denver Outlet,West
+I0002050,S014,P0100,34,43,2025-07-16,True,Readwell Resistance Bands,Sports,Denver Outlet,West
+I0001977,S014,P0027,36,43,2025-10-15,True,Urbanpeak Wireless Earbuds,Electronics,Denver Outlet,West
+I0002000,S014,P0050,36,37,2025-10-01,True,Urbanpeak Vitamin C Serum,Beauty,Denver Outlet,West
+I0002010,S014,P0060,36,40,2025-03-15,True,Everfit Wireless Earbuds,Electronics,Denver Outlet,West
+I0002066,S014,P0116,36,42,2025-11-14,True,Purely Graphic Tee,Clothing,Denver Outlet,West
+I0001957,S014,P0007,39,44,2025-05-29,True,Brightco Face Cleanser,Beauty,Denver Outlet,West
+I0002083,S014,P0133,40,40,2025-01-13,True,Novaworks Leadership Handbook,Books,Denver Outlet,West
+I0002091,S014,P0141,40,44,2025-03-14,True,Novaworks Sci-Fi Paperback,Books,Denver Outlet,West
+I0001992,S014,P0042,41,41,2025-03-21,True,Novaworks Running Cap,Sports,Denver Outlet,West
+I0001981,S014,P0031,42,42,2025-04-22,True,Readwell Graphic Tee,Clothing,Denver Outlet,West
+I0001990,S014,P0040,42,43,2025-07-09,True,Northline Wall Clock,Home & Kitchen,Denver Outlet,West
+I0002055,S014,P0105,42,43,2025-03-22,True,Readwell Sci-Fi Paperback,Books,Denver Outlet,West
+I0001050,S007,P0150,1,10,2025-08-02,True,Casanova Brow Pencil,Beauty,Los Angeles Mall,West
+I0001029,S007,P0129,2,29,2025-06-08,True,Brightco Finance Basics,Books,Los Angeles Mall,West
+I0001037,S007,P0137,6,14,2025-08-27,True,Urbanpeak Fast Charger,Electronics,Los Angeles Mall,West
+I0000924,S007,P0024,18,21,2025-05-30,True,Purely Finance Basics,Books,Los Angeles Mall,West
+I0000956,S007,P0056,18,37,2025-03-19,True,Brightco Screen Protector,Electronics,Los Angeles Mall,West
+I0001048,S007,P0148,18,29,2025-01-05,True,Northline Cotton Throw,Home & Kitchen,Los Angeles Mall,West
+I0000921,S007,P0021,21,29,2025-07-08,True,Casanova Finance Basics,Books,Los Angeles Mall,West
+I0000943,S007,P0043,21,29,2025-12-03,True,Novaworks Bluetooth Speaker,Electronics,Los Angeles Mall,West
+I0000995,S007,P0095,21,27,2025-03-14,True,Everfit Denim Jacket,Clothing,Los Angeles Mall,West
+I0000918,S007,P0018,22,24,2025-10-21,True,Urbanpeak Mystery Novel,Books,Los Angeles Mall,West
+I0000962,S007,P0062,22,31,2025-12-14,True,Urbanpeak Analytics Primer,Books,Los Angeles Mall,West
+I0000944,S007,P0044,23,30,2025-10-10,True,Urbanpeak Laptop Sleeve,Electronics,Los Angeles Mall,West
+I0000937,S007,P0037,24,25,2025-10-23,True,Casanova Mechanical Keyboard,Electronics,Los Angeles Mall,West
+I0000955,S007,P0055,24,31,2025-06-18,True,Northline Finance Basics,Books,Los Angeles Mall,West
+I0000904,S007,P0004,26,26,2025-04-10,True,Urbanpeak Mystery Novel,Books,Los Angeles Mall,West
+I0000905,S007,P0005,27,31,2025-01-15,True,Northline Phone Case,Electronics,Los Angeles Mall,West
+I0000982,S007,P0082,27,28,2025-10-04,True,Urbanpeak Table Lamp,Home & Kitchen,Los Angeles Mall,West
+I0001006,S007,P0106,27,34,2025-09-16,True,Northline Mixing Bowls,Home & Kitchen,Los Angeles Mall,West
+I0000923,S007,P0023,28,35,2025-10-23,True,Urbanpeak Young Reader Set,Books,Los Angeles Mall,West
+I0001025,S007,P0125,29,37,2025-06-12,True,Brightco Water Bottle,Sports,Los Angeles Mall,West
+I0000946,S007,P0046,30,43,2025-12-25,True,Everfit Basketball,Sports,Los Angeles Mall,West
+I0001011,S007,P0111,30,42,2025-12-02,True,Purely Matte Lipstick,Beauty,Los Angeles Mall,West
+I0001032,S007,P0132,30,43,2025-08-09,True,Casanova Performance Jacket,Clothing,Los Angeles Mall,West
+I0000949,S007,P0049,31,37,2025-11-03,True,Novaworks Knife Set,Home & Kitchen,Los Angeles Mall,West
+I0000952,S007,P0052,31,39,2025-04-29,True,Novaworks Picture Book,Books,Los Angeles Mall,West
+I0000973,S007,P0073,31,36,2025-03-30,True,Novaworks Hair Dryer,Beauty,Los Angeles Mall,West
+I0001015,S007,P0115,31,43,2025-12-27,True,Everfit Denim Jacket,Clothing,Los Angeles Mall,West
+I0000975,S007,P0075,32,39,2025-06-12,True,Novaworks Water Bottle,Sports,Los Angeles Mall,West
+I0001036,S007,P0136,32,44,2025-06-01,True,Novaworks Foundation,Beauty,Los Angeles Mall,West
+I0000906,S007,P0006,33,36,2025-11-25,True,Urbanpeak Mechanical Keyboard,Electronics,Los Angeles Mall,West
+I0000941,S007,P0041,33,41,2025-03-21,True,Northline Vitamin C Serum,Beauty,Los Angeles Mall,West
+I0000976,S007,P0076,33,43,2025-01-25,True,Everfit Vitamin C Serum,Beauty,Los Angeles Mall,West
+I0000989,S007,P0089,33,37,2025-10-09,True,Northline Fast Charger,Electronics,Los Angeles Mall,West
+I0000991,S007,P0091,33,40,2025-06-03,True,Brightco Curl Cream,Beauty,Los Angeles Mall,West
+I0000909,S007,P0009,34,35,2025-09-07,True,Casanova Wireless Mouse,Electronics,Los Angeles Mall,West
+I0001040,S007,P0140,34,36,2025-09-17,True,Northline Training Mat,Sports,Los Angeles Mall,West
+I0000929,S007,P0029,35,43,2025-07-12,True,Purely Basketball,Sports,Los Angeles Mall,West
+I0000942,S007,P0042,35,39,2025-06-18,True,Novaworks Running Cap,Sports,Los Angeles Mall,West
+I0001005,S007,P0105,35,39,2025-02-11,True,Readwell Sci-Fi Paperback,Books,Los Angeles Mall,West
+I0001026,S007,P0126,36,41,2025-06-04,True,Northline Finance Basics,Books,Los Angeles Mall,West
+I0000927,S007,P0027,37,41,2025-06-01,True,Urbanpeak Wireless Earbuds,Electronics,Los Angeles Mall,West
+I0000938,S007,P0038,38,38,2025-08-23,True,Brightco Sneakers,Clothing,Los Angeles Mall,West
+I0000926,S007,P0026,39,39,2025-07-20,True,Novaworks Face Cleanser,Beauty,Los Angeles Mall,West
+I0000963,S007,P0063,39,39,2025-12-11,True,Urbanpeak Screen Protector,Electronics,Los Angeles Mall,West
+I0001009,S007,P0109,39,40,2025-03-20,True,Novaworks Training Cones,Sports,Los Angeles Mall,West
+I0001030,S007,P0130,39,42,2025-05-20,True,Novaworks Wrap Dress,Clothing,Los Angeles Mall,West
+I0000996,S007,P0096,41,43,2025-10-07,True,Urbanpeak Soccer Ball,Sports,Los Angeles Mall,West
+I0001021,S007,P0121,41,42,2025-01-25,True,Novaworks Moisturizer,Beauty,Los Angeles Mall,West
+I0000936,S007,P0036,42,42,2025-07-17,True,Northline Hiking Backpack,Sports,Los Angeles Mall,West
+I0001110,S008,P0060,0,15,2025-07-02,True,Everfit Wireless Earbuds,Electronics,Seattle Mall,West
+I0001134,S008,P0084,2,37,2025-07-13,True,Readwell Drawer Organizer,Home & Kitchen,Seattle Mall,West
+I0001074,S008,P0024,3,28,2025-05-12,True,Purely Finance Basics,Books,Seattle Mall,West
+I0001082,S008,P0032,4,19,2025-11-28,True,Novaworks Laptop Sleeve,Electronics,Seattle Mall,West
+I0001059,S008,P0009,6,36,2025-12-10,True,Casanova Wireless Mouse,Electronics,Seattle Mall,West
+I0001151,S008,P0101,6,39,2025-08-24,True,Northline Ceramic Pan,Home & Kitchen,Seattle Mall,West
+I0001081,S008,P0031,7,17,2025-11-15,True,Readwell Graphic Tee,Clothing,Seattle Mall,West
+I0001137,S008,P0087,10,37,2025-10-29,True,Purely Noise Cancelling Headphones,Electronics,Seattle Mall,West
+I0001189,S008,P0139,12,28,2025-04-06,True,Everfit Bluetooth Speaker,Electronics,Seattle Mall,West
+I0001159,S008,P0109,13,30,2025-03-21,True,Novaworks Training Cones,Sports,Seattle Mall,West
+I0001108,S008,P0058,15,31,2025-10-29,True,Urbanpeak Matte Lipstick,Beauty,Seattle Mall,West
+I0001198,S008,P0148,15,23,2025-10-18,True,Northline Cotton Throw,Home & Kitchen,Seattle Mall,West
+I0001113,S008,P0063,17,38,2025-02-15,True,Urbanpeak Screen Protector,Electronics,Seattle Mall,West
+I0001070,S008,P0020,21,39,2025-08-01,True,Everfit Wrap Dress,Clothing,Seattle Mall,West
+I0001168,S008,P0118,21,34,2025-09-13,True,Readwell Pantry Bins,Home & Kitchen,Seattle Mall,West
+I0001061,S008,P0011,24,32,2025-04-25,True,Brightco Ceramic Pan,Home & Kitchen,Seattle Mall,West
+I0001153,S008,P0103,25,26,2025-10-10,True,Northline Sneakers,Clothing,Seattle Mall,West
+I0001084,S008,P0034,26,30,2025-10-13,True,Purely Table Lamp,Home & Kitchen,Seattle Mall,West
+I0001102,S008,P0052,26,44,2025-09-23,True,Novaworks Picture Book,Books,Seattle Mall,West
+I0001064,S008,P0014,27,42,2025-08-09,True,Casanova Wireless Earbuds,Electronics,Seattle Mall,West
+I0001136,S008,P0086,27,31,2025-06-30,True,Readwell Wireless Earbuds,Electronics,Seattle Mall,West
+I0001166,S008,P0116,27,27,2025-02-22,True,Purely Graphic Tee,Clothing,Seattle Mall,West
+I0001162,S008,P0112,29,43,2025-12-24,True,Urbanpeak Wireless Earbuds,Electronics,Seattle Mall,West
+I0001193,S008,P0143,29,42,2025-06-30,True,Brightco Analytics Primer,Books,Seattle Mall,West
+I0001150,S008,P0100,30,42,2025-05-02,True,Readwell Resistance Bands,Sports,Seattle Mall,West
+I0001172,S008,P0122,32,33,2025-09-17,True,Everfit Curl Cream,Beauty,Seattle Mall,West
+I0001053,S008,P0003,33,41,2025-11-04,True,Purely Wireless Mouse,Electronics,Seattle Mall,West
+I0001087,S008,P0037,33,33,2025-06-24,True,Casanova Mechanical Keyboard,Electronics,Seattle Mall,West
+I0001180,S008,P0130,33,41,2025-04-28,True,Novaworks Wrap Dress,Clothing,Seattle Mall,West
+I0001142,S008,P0092,34,36,2025-01-14,True,Northline Moisturizer,Beauty,Seattle Mall,West
+I0001167,S008,P0117,34,40,2025-07-05,True,Brightco Knife Set,Home & Kitchen,Seattle Mall,West
+I0001080,S008,P0030,35,36,2025-03-27,True,Urbanpeak Table Lamp,Home & Kitchen,Seattle Mall,West
+I0001160,S008,P0110,35,36,2025-03-26,True,Urbanpeak Matte Lipstick,Beauty,Seattle Mall,West
+I0001144,S008,P0094,38,38,2025-07-07,True,Novaworks Picture Book,Books,Seattle Mall,West
+I0001192,S008,P0142,38,42,2025-06-11,True,Urbanpeak Hoodie,Clothing,Seattle Mall,West
+I0001169,S008,P0119,39,39,2025-08-13,True,Casanova Picture Book,Books,Seattle Mall,West
+I0001066,S008,P0016,44,44,2025-09-14,True,Purely Graphic Tee,Clothing,Seattle Mall,West

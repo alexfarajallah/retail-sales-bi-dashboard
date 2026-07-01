@@ -1,0 +1,16 @@
+store_id,store_name,region,revenue,profit,orders
+S015,Online Store,Online,415683.91,156591.58,1018
+S007,Los Angeles Mall,West,207432.33,79547.71,461
+S008,Seattle Mall,West,204736.82,78093.02,456
+S006,Atlanta High Street,South,184665.37,70554.99,397
+S009,Toronto Mall,Canada,174977.28,65730.53,387
+S002,Boston Outlet,Northeast,174820.09,65197.2,390
+S014,Denver Outlet,West,169578.82,64124.24,387
+S005,Dallas High Street,Unknown,156673.81,59862.42,363
+S004,Detroit Mall,Midwest,150921.63,57038.95,353
+S011,London Mall,Uk,149823.47,54598.01,338
+S001,New York Outlet,Northeast,147328.1,57115.97,358
+S003,Chicago Mall,Midwest,142901.49,53168.56,340
+S012,Manchester High Street,Uk,137333.99,50010.39,347
+S010,Vancouver High Street,Canada,132649.04,49192.39,316
+S013,Phoenix Mall,Southwest,129303.29,50065.94,302

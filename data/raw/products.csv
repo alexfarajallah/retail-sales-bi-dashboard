@@ -1,0 +1,156 @@
+product_id,product_name,category,subcategory,brand,unit_cost,unit_price
+P0001,CasaNova Basketball,  Sports ,Team Sports,CasaNova,88.61,
+P0002,EverFit Moisturizer,Beauty,Skincare,everfit,31.46,67.42
+P0003,Purely Wireless Mouse,Electronics,computing,  Purely ,92.71,161.14
+P0004,UrbanPeak Mystery Novel,Books,FICTION,UrbanPeak,10.61,23.92
+P0005,NORTHLINE PHONE CASE,  Electronics ,MOBILE,Northline,112.43,205.31
+P0006,UrbanPeak Mechanical Keyboard,Electronics,Computing,UrbanPeak,18.2,29.56
+P0007,BrightCo Face Cleanser,beauty,Skincare,BrightCo,34.64,71.85
+P0008,everfit leadership handbook,Books,business,EverFit,8.89,13.78
+P0009,CasaNova Wireless Mouse,  Electronics ,computing,  CasaNova ,64.94,131.69
+P0010,NORTHLINE SCI-FI PAPERBACK,Books,FICTION,,22.23,35.6
+P0011,BrightCo Ceramic Pan,Home & Kitchen,Cookware,BrightCo,102.98,174.8
+P0012,EverFit Hoodie,clothing,Kids,EverFit,19.41,30.08
+P0013,Northline Resistance Bands,sports,Fitness,  Northline ,56.7,89.31
+P0014,CasaNova Wireless Earbuds,  Electronics ,AUDIO,casanova,147.53,231.46
+P0015,CasaNova Wireless Earbuds,ELECTRONICS,audio,CasaNova,10.79,25.19
+P0016,Purely Graphic Tee,CLOTHING,Kids,purely,35.65,54.33
+P0017,  Northline Screen Protector ,Electronics,Mobile,Northline,18.39,37.15
+P0018,UrbanPeak Mystery Novel,Books,Fiction,  UrbanPeak ,14.47,21.35
+P0019,Purely Matte Lipstick,beauty,Cosmetics,Purely,5.79,8.8
+P0020,EverFit Wrap Dress,clothing,WOMEN,EverFit,30.32,49.48
+P0021,CasaNova Finance Basics,Books,BUSINESS,CasaNova,9.91,15.65
+P0022,UrbanPeak Mixing Bowls,Home & Kitchen,COOKWARE,URBANPEAK,43.85,87.4
+P0023,UrbanPeak Young Reader Set,books,Children,UrbanPeak,13.53,24.91
+P0024,Purely Finance Basics,Books,BUSINESS,Purely,21.1,43.34
+P0025,CasaNova Phone Case,  Electronics ,Mobile,CASANOVA,73.32,160.13
+P0026,  NovaWorks Face Cleanser ,Beauty,  Skincare ,NovaWorks,8.6,15.48
+P0027,UrbanPeak Wireless Earbuds,Electronics,Audio,UrbanPeak,61.03,116.62
+P0028,NovaWorks Slim Jeans,Clothing,Men,NovaWorks,18.2,29.3
+P0029,Purely Basketball,Sports,Team Sports,Purely,50.56,101.93
+P0030,urbanpeak table lamp,HOME & KITCHEN,Decor,UrbanPeak,15.37,35.95
+P0031,readwell graphic tee,Clothing,  Kids ,Readwell,18.02,26.57
+P0032,novaworks laptop sleeve,Electronics,  Computing ,NovaWorks,13.06,29.87
+P0033,BrightCo Slim Jeans,Clothing,Men,BrightCo,47.16,97.08
+P0034,  Purely Table Lamp ,Home & Kitchen,Decor,  Purely ,72.41,129.25
+P0035,NovaWorks Mixing Bowls,home & kitchen,  Cookware ,NOVAWORKS,84.66,130.89
+P0036,Northline Hiking Backpack,Sports,Outdoor,northline,77.73,142.91
+P0037,CasaNova Mechanical Keyboard,  Electronics ,COMPUTING,CasaNova,19.44,37.25
+P0038,BRIGHTCO SNEAKERS,Clothing,Kids,BrightCo,37.45,73.56
+P0039,UrbanPeak Finance Basics,BOOKS,Business,UrbanPeak,17.08,34.61
+P0040,northline wall clock,Home & Kitchen,Decor,Northline,68.11,115.3
+P0041,NORTHLINE VITAMIN C SERUM,Beauty,skincare,Northline,37.53,58.94
+P0042,NovaWorks Running Cap,SPORTS,Outdoor,novaworks,46.51,94.41
+P0043,NovaWorks Bluetooth Speaker,Electronics,  Audio ,NovaWorks,144.86,215.62
+P0044,urbanpeak laptop sleeve,Electronics,Computing,URBANPEAK,84.84,
+P0045,EVERFIT DRAWER ORGANIZER,HOME & KITCHEN,Storage,EverFit,73.12,123.16
+P0046,  EverFit Basketball ,sports,Team Sports,EverFit,27.72,57.26
+P0047,EverFit Pantry Bins,Home & Kitchen,STORAGE,everfit,8.66,13.9
+P0048,UrbanPeak Yoga Leggings,Clothing,  Women ,URBANPEAK,33.88,61.09
+P0049,novaworks knife set,HOME & KITCHEN,Cookware,NovaWorks,47.82,98.57
+P0050,UrbanPeak Vitamin C Serum,Beauty,SKINCARE,UrbanPeak,5.47,8.12
+P0051,NovaWorks Moisturizer,BEAUTY,  Skincare ,NovaWorks,22.58,36.65
+P0052,  NovaWorks Picture Book ,books,Children,NovaWorks,21.55,41.19
+P0053,Northline Noise Cancelling Headphones,ELECTRONICS,Audio,Northline,20.91,44.13
+P0054,Northline Drawer Organizer,Home & Kitchen,Storage,  Northline ,33.18,51.05
+P0055,Northline Finance Basics,BOOKS,  Business ,Northline,18.37,37.63
+P0056,BrightCo Screen Protector,Electronics,Mobile,BRIGHTCO,120.64,225.5
+P0057,EverFit Young Reader Set,BOOKS,Children,EVERFIT,4.61,10.84
+P0058,URBANPEAK MATTE LIPSTICK,Beauty,COSMETICS,UrbanPeak,23.2,52.76
+P0059,Northline Sneakers,clothing,kids,northline,12.07,27.65
+P0060,EverFit Wireless Earbuds,Electronics,Audio,EVERFIT,112.48,205.15
+P0061,  EverFit Repair Shampoo ,Beauty,  Haircare ,EVERFIT,11.9,21.35
+P0062,URBANPEAK ANALYTICS PRIMER,  Books ,business,urbanpeak,15.75,33.98
+P0063,URBANPEAK SCREEN PROTECTOR,Electronics,Mobile,urbanpeak,53.05,105.34
+P0064,BrightCo Hair Dryer,Beauty,Haircare,brightco,7.69,14.48
+P0065,UrbanPeak Picture Book,books,Children,urbanpeak,22.09,42.25
+P0066,NovaWorks Face Cleanser,Beauty,Skincare,NovaWorks,52.33,79.14
+P0067,casanova hoodie,clothing,Kids,CasaNova,31.15,73.92
+P0068,UrbanPeak Laptop Sleeve,Electronics,Computing,  UrbanPeak ,90.16,196.07
+P0069,brightco bluetooth speaker,electronics,Audio,BrightCo,25.6,48.76
+P0070,northline slim jeans,Clothing,Men,Northline,7.43,12.86
+P0071,BRIGHTCO TRAINING CONES,SPORTS,Team Sports,BrightCo,43.03,92.16
+P0072,novaworks mechanical keyboard,Electronics,Computing,NovaWorks,142.07,212.44
+P0073,NovaWorks Hair Dryer,Beauty,Haircare,NOVAWORKS,39.74,80.13
+P0074,NORTHLINE PANTRY BINS,HOME & KITCHEN,storage,Northline,59.55,132.12
+P0075,NovaWorks Water Bottle,Sports,Outdoor,NovaWorks,40.57,61.95
+P0076,EVERFIT VITAMIN C SERUM,Beauty,skincare,EVERFIT,23.9,39.91
+P0077,CasaNova Oxford Shirt,Clothing,Men,casanova,21.21,45.58
+P0078,Readwell Training Cones,sports,Team Sports,READWELL,73.88,137.24
+P0079,Purely Picture Book,BOOKS,Children,Purely,13.68,28.79
+P0080,CasaNova Young Reader Set,BOOKS,Children,,5.07,11.33
+P0081,UrbanPeak Wrap Dress,  Clothing ,Women,urbanpeak,11.53,18.47
+P0082,UrbanPeak Table Lamp,HOME & KITCHEN,Decor,UrbanPeak,72.5,150.49
+P0083,NovaWorks Matte Lipstick,beauty,COSMETICS,novaworks,35.46,54.28
+P0084,readwell drawer organizer,Home & Kitchen,storage,Readwell,73.42,130.56
+P0085,Readwell Hair Dryer,Beauty,Haircare,Readwell,34.8,53.4
+P0086,Readwell Wireless Earbuds,electronics,Audio,Readwell,98.32,178.81
+P0087,purely noise cancelling headphones,Electronics,AUDIO,Purely,81.07,188.88
+P0088,Readwell Historical Fiction,Books,Fiction,Readwell,5.56,10.37
+P0089,  Northline Fast Charger ,Electronics,MOBILE,Northline,9.08,20.44
+P0090,  Purely Foundation ,beauty,cosmetics,Purely,4.05,7.0
+P0091,BrightCo Curl Cream,Beauty,HAIRCARE,BRIGHTCO,16.62,35.9
+P0092,Northline Moisturizer,Beauty,Skincare,  Northline ,53.71,88.27
+P0093,NovaWorks Sci-Fi Paperback,Books,  Fiction ,NovaWorks,11.87,17.47
+P0094,NOVAWORKS PICTURE BOOK,Books,Children,NovaWorks,27.87,42.68
+P0095,EverFit Denim Jacket,Clothing,WOMEN,EverFit,28.89,47.87
+P0096,UrbanPeak Soccer Ball,Sports,  Team Sports ,,84.34,133.6
+P0097,UrbanPeak Graphic Tee,Clothing,KIDS,URBANPEAK,42.16,68.67
+P0098,UrbanPeak Wall Clock,HOME & KITCHEN,Decor,UrbanPeak,55.84,120.8
+P0099,  Purely Repair Shampoo ,beauty,HAIRCARE,Purely,10.99,17.72
+P0100,Readwell Resistance Bands,  Sports ,Fitness,Readwell,23.24,54.98
+P0101,Northline Ceramic Pan,Home & Kitchen,cookware,Northline,19.87,29.79
+P0102,purely cotton throw,Home & Kitchen,Decor,Purely,56.77,134.51
+P0103,Northline Sneakers,Clothing,Kids,northline,29.0,57.04
+P0104,novaworks mixing bowls,home & kitchen,Cookware,NovaWorks,47.54,72.52
+P0105,readwell sci-fi paperback,Books,Fiction,Readwell,9.31,15.73
+P0106,Northline Mixing Bowls,Home & Kitchen,  Cookware ,Northline,24.87,49.81
+P0107,NovaWorks Laundry Basket,Home & Kitchen,Storage,NovaWorks,79.68,140.33
+P0108,CASANOVA KETTLEBELL,sports,FITNESS,CASANOVA,46.5,106.79
+P0109,NovaWorks Training Cones,Sports,team sports,NovaWorks,37.05,59.92
+P0110,urbanpeak matte lipstick,Beauty,Cosmetics,UrbanPeak,3.15,6.28
+P0111,Purely Matte Lipstick,  Beauty ,cosmetics,  Purely ,33.76,64.09
+P0112,urbanpeak wireless earbuds,Electronics,Audio,UrbanPeak,54.58,90.81
+P0113,NovaWorks Oxford Shirt,Clothing,men,novaworks,11.36,17.0
+P0114,UrbanPeak Denim Jacket,Clothing,  Women ,UrbanPeak,57.22,93.45
+P0115,EverFit Denim Jacket,Clothing,Women,  EverFit ,48.1,105.87
+P0116,Purely Graphic Tee,Clothing,Kids,Purely,32.02,66.96
+P0117,BrightCo Knife Set,  Home & Kitchen ,Cookware,BRIGHTCO,101.55,153.37
+P0118,readwell pantry bins,Home & Kitchen,Storage,Readwell,38.69,75.35
+P0119,CasaNova Picture Book,BOOKS,Children,CasaNova,21.26,37.93
+P0120,casanova young reader set,Books,Children,CasaNova,9.0,14.78
+P0121,NovaWorks Moisturizer,Beauty,SKINCARE,  NovaWorks ,40.42,70.13
+P0122,EverFit Curl Cream,Beauty,Haircare,EverFit,25.99,39.31
+P0123,Purely Wireless Earbuds,  Electronics ,Audio,Purely,100.18,180.59
+P0124,novaworks historical fiction,Books,Fiction,NovaWorks,10.97,24.43
+P0125,BrightCo Water Bottle,Sports,  Outdoor ,BrightCo,72.91,137.71
+P0126,Northline Finance Basics,Books,business,Northline,25.52,40.81
+P0127,CasaNova Mixing Bowls,Home & Kitchen,Cookware,CasaNova,78.48,121.83
+P0128,everfit kettlebell,  Sports ,Fitness,everfit,36.4,77.24
+P0129,  BrightCo Finance Basics ,Books,  Business ,brightco,8.12,15.13
+P0130,novaworks wrap dress,Clothing,Women,NovaWorks,59.23,95.29
+P0131,EverFit Matte Lipstick,  Beauty ,  Cosmetics ,everfit,49.09,83.21
+P0132,CasaNova Performance Jacket,Clothing,MEN,CasaNova,35.35,58.83
+P0133,NovaWorks Leadership Handbook,books,Business,NovaWorks,7.09,11.41
+P0134,EverFit Wireless Mouse,electronics,computing,EverFit,126.32,241.79
+P0135,Purely Leadership Handbook,Books,Business,Purely,11.92,17.99
+P0136,NovaWorks Foundation,Beauty,COSMETICS,NovaWorks,7.35,13.3
+P0137,UrbanPeak Fast Charger,Electronics,Mobile,urbanpeak,84.4,156.79
+P0138,purely hoodie,Clothing,Kids,purely,65.0,97.49
+P0139,  EverFit Bluetooth Speaker ,Electronics,Audio,EVERFIT,58.56,109.54
+P0140,Northline Training Mat,  Sports ,fitness,Northline,86.98,148.58
+P0141,NovaWorks Sci-Fi Paperback,Books,FICTION,NovaWorks,15.75,24.92
+P0142,URBANPEAK HOODIE,  Clothing ,kids,UrbanPeak,18.61,40.95
+P0143,  BrightCo Analytics Primer ,Books,Business,brightco,10.31,16.71
+P0144,casanova moisturizer,Beauty,  Skincare ,casanova,49.08,77.25
+P0145,northline repair shampoo,Beauty,Haircare,,29.11,45.46
+P0146,EverFit Resistance Bands,Sports,Fitness,EverFit,69.26,126.08
+P0147,NORTHLINE MATTE LIPSTICK,Beauty,cosmetics,northline,6.06,8.92
+P0148,Northline Cotton Throw,  Home & Kitchen ,decor,Northline,31.83,52.39
+P0149,PURELY BROW PENCIL,Beauty,COSMETICS,Purely,20.38,41.68
+P0150,CasaNova Brow Pencil,Beauty,Cosmetics,casanova,37.25,63.64
+P0005,NORTHLINE PHONE CASE,  Electronics ,MOBILE,Northline,112.43,205.31
+P0055,Northline Finance Basics,BOOKS,  Business ,Northline,18.37,37.63
+P0107,NovaWorks Laundry Basket,Home & Kitchen,Storage,NovaWorks,79.68,140.33
+P0009,CasaNova Wireless Mouse,  Electronics ,computing,  CasaNova ,64.94,131.69
+P0025,CasaNova Phone Case,  Electronics ,Mobile,CASANOVA,73.32,160.13

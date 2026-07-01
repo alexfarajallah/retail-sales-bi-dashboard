@@ -1,0 +1,816 @@
+customer_id,first_name,last_name,gender,age,city,country,signup_date,customer_segment
+C00001,olivia,Johnson,non-binary,33.0,Los Angeles,USA,2024-04-16,Regular
+C00002,sophia,Wilson,Male,49.0,CHICAGO,usa,2023-06-17,Regular
+C00003,mason,Lee,Female,43.0,new york,  USA ,2022-08-22,Loyal
+C00004,Cameron,Martinez,FEMALE,47.0,london,UNITED KINGDOM,2022-06-05,Regular
+C00005,Liam,LEWIS,Female,38.0,toronto,CANADA,2022-12-12,LOYAL
+C00006,Olivia,Smith,Male,18.0,houston,USA,2022-06-17,Regular
+C00007,Hayden,Miller,female,23.0,Los Angeles,USA,2023-06-09,Regular
+C00008,skyler,Hall,Male,33.0,San Diego,USA,2024-03-08,Regular
+C00009,Morgan,Martinez,Female,36.0,Toronto,Canada,2024-04-15,Regular
+C00010,MASON,  Martinez ,MALE,25.0,Phoenix,USA,2022-11-16,  Loyal 
+C00011,Parker,Clark,male,31.0,Los Angeles,USA,2023-11-27,New
+C00012,Skyler,Lee,Female,57.0,Los Angeles,USA,2022-02-19,  New 
+C00013,Hayden,  Garcia ,male,48.0,Manchester,United Kingdom,2022-01-28,  Regular 
+C00014,Hayden,Hall,Female,51.0,chicago,USA,2023-02-02,Regular
+C00015,Taylor,JONES,Male,31.0,Phoenix,USA,2024-03-02,Regular
+C00016,cameron,  Hall ,Female,37.0,  Dallas ,USA,2023-01-16,Loyal
+C00017,parker,johnson,Male,54.0,phoenix,USA,2024-06-17,VIP
+C00018,Taylor,Smith,female,35.0,London,United Kingdom,2025-01-29,loyal
+C00019,riley,Miller,Female,56.0,New York,USA,2025-03-12,Regular
+C00020,Reese,rodriguez,MALE,38.0,Phoenix,  USA ,2022-08-28,Regular
+C00021,ALEX,Miller,Male,41.0,MANCHESTER,United Kingdom,2025-02-20,Regular
+C00022,Parker,brown,female,42.0,Toronto,canada,2025-01-24,vip
+C00023,Casey,Walker,Female,52.0,SAN DIEGO,usa,2024-11-07,Regular
+C00024,casey,Clark,Female,42.0,dallas,USA,2024-09-06,New
+C00025,Sophia,Anderson,Female,41.0,London,United Kingdom,2022-07-04,NEW
+C00026,Quinn,martin,Female,74.0,Vancouver,Canada,2024-11-16,Regular
+C00027,Jordan,lewis,  Female ,18.0,houston,  USA ,2022-05-03,  Regular 
+C00028,LIAM,Thomas,Male,57.0,Phoenix,USA,2024-07-23,LOYAL
+C00029,Jamie,Brown,Female,33.0,Houston,USA,2023-05-16,New
+C00030,Sophia,Lee,MALE,48.0,Vancouver,CANADA,2023-01-30,Loyal
+C00031,NOAH,Wilson,Male,61.0,Chicago,  USA ,2024-10-29,New
+C00032,Mason,rodriguez,Male,22.0,Manchester,United Kingdom,2024-07-28,Loyal
+C00033,Hayden,moore,Male,18.0,  Los Angeles ,USA,2023-09-20,Regular
+C00034,Taylor,WALKER,female,41.0,Toronto,Canada,2024-07-18,Regular
+C00035,  Morgan ,Anderson,Male,27.0,phoenix,USA,2023-06-10,New
+C00036,  Mason ,rodriguez,Male,58.0,SEATTLE,USA,2022-05-23,Loyal
+C00037,Liam,Miller,male,19.0,  Toronto ,canada,2023-06-15,New
+C00038,  Emma ,SMITH,female,44.0,Toronto,Canada,2024-03-09,new
+C00039,RILEY,Walker,Female,21.0,Vancouver,canada,2022-02-13,Loyal
+C00040,liam,clark,Female,55.0,SEATTLE,usa,2024-04-17,VIP
+C00041,Noah,  Johnson ,Male,24.0,Vancouver,canada,2024-05-01,NEW
+C00042,Riley,Davis,MALE,42.0,Philadelphia,  USA ,2025-03-22,New
+C00043,HAYDEN,Rodriguez,Male,63.0,Philadelphia,USA,2025-02-02,Regular
+C00044,Alex,Rodriguez,Female,18.0,Los Angeles,USA,2024-02-01,Regular
+C00045,Drew,DAVIS,MALE,46.0,san diego,USA,2023-11-10,New
+C00046,Skyler,clark,Male,35.0,dallas,USA,2024-06-03,regular
+C00047,Drew,Lewis,Female,33.0,Philadelphia,usa,2024-10-07,New
+C00048,Liam,Martin,Female,30.0,  San Diego ,usa,2022-07-04,Loyal
+C00049,Maya,Walker,Female,46.0,Toronto,canada,2024-02-09,  Loyal 
+C00050,  Hayden ,Moore,Female,39.0,Manchester,United Kingdom,2022-06-19,Loyal
+C00051,Riley,Thomas,Male,18.0,Phoenix,USA,2022-10-07,loyal
+C00052,SKYLER,Lee,Female,46.0,vancouver,Canada,2024-07-04,regular
+C00053,  Emma ,miller,Female,31.0,Seattle,USA,2023-12-06,  Regular 
+C00054,Skyler,Miller,Male,40.0,Austin,USA,2022-08-18,New
+C00055,  Maya ,Clark,  Male ,18.0,  Chicago ,usa,2024-01-15,regular
+C00056,Taylor,THOMAS,  Non-binary ,41.0,LOS ANGELES,usa,2023-10-26,Loyal
+C00057,taylor,  Hall ,  Female ,44.0,new york,USA,2023-08-11,New
+C00058,liam,Jones,Female,41.0,DALLAS,usa,2022-02-14,vip
+C00059,Noah,WALKER,Male,41.0,TORONTO,Canada,2022-10-09,Loyal
+C00060,Ethan,Rodriguez,Male,18.0,Seattle,USA,2024-10-20,regular
+C00061,Riley,rodriguez,Non-binary,33.0,London,United Kingdom,2024-05-11,  New 
+C00062,Maya,Martinez,Female,23.0,Vancouver,Canada,2025-01-03,Regular
+C00063,Skyler,lewis,Male,36.0,Manchester,United Kingdom,2025-02-25,  Regular 
+C00064,Reese,Thomas,,,,USA,2024-02-24,
+C00065,Liam,  Lewis ,male,31.0,houston,USA,2023-07-26,Loyal
+C00066,  Taylor ,Lee,,27.0,Phoenix,USA,2023-09-08,
+C00067,Parker,Smith,,,,United Kingdom,2022-03-03,
+C00068,Quinn,Rodriguez,,18.0,Houston,usa,2024-11-01,new
+C00069,Jamie,WALKER,Female,47.0,Dallas,USA,2023-07-30,REGULAR
+C00070,Morgan,Smith,Female,18.0,CHICAGO,USA,2025-01-07,New
+C00071,Rowan,Garcia,female,26.0,Houston,  USA ,2024-10-21,Loyal
+C00072,Rowan,Martin,Male,54.0,Manchester,United Kingdom,2024-09-02,VIP
+C00073,Avery,MARTIN,MALE,55.0,london,United Kingdom,2022-07-18,Regular
+C00074,Morgan,  Lee ,Female,61.0,Toronto,Canada,2023-09-01,regular
+C00075,ETHAN,Brown,Male,43.0,los angeles,USA,2022-11-24,Regular
+C00076,Casey,Thomas,FEMALE,54.0,Chicago,usa,2024-01-03,  Loyal 
+C00077,Parker,Smith,Female,42.0,Chicago,USA,2024-08-13,Regular
+C00078,Mason,  Walker ,Female,18.0,philadelphia,USA,2024-10-27,New
+C00079,noah,Walker,male,26.0,Los Angeles,USA,2023-11-15,loyal
+C00080,Avery,clark,Female,78.0,San Diego,USA,2024-05-13,VIP
+C00081,Sophia,Miller,Female,43.0,Austin,  USA ,2023-03-29,Regular
+C00082,taylor,Miller,Female,30.0,Chicago,USA,2022-11-30,Loyal
+C00083,Mason,Lewis,female,37.0,  Los Angeles ,  USA ,2022-05-13,  Regular 
+C00084,Sophia,Walker,female,27.0,Phoenix,USA,2023-01-01,New
+C00085,Morgan,Wilson,Female,39.0,san diego,USA,2024-06-01,  Loyal 
+C00086,Taylor,davis,Female,45.0,Philadelphia,USA,2022-11-14,loyal
+C00087,Emma,Martin,  Female ,39.0,austin,USA,2022-10-26,Regular
+C00088,Reese,Davis,Male,59.0,San Diego,USA,2022-06-08,Regular
+C00089,Jamie,Brown,Male,41.0,Chicago,USA,2025-01-05,  New 
+C00090,Liam,  Clark ,Female,55.0,los angeles,USA,2022-07-03,loyal
+C00091,  Liam ,WILSON,  Female ,34.0,Austin,USA,2023-06-10,New
+C00092,Morgan,Brown,Male,32.0,San Diego,USA,2025-01-11,  Regular 
+C00093,CAMERON,Hall,female,34.0,DALLAS,USA,2024-10-12,  New 
+C00094,Cameron,LEWIS,  Male ,48.0,TORONTO,Canada,2023-11-06,Loyal
+C00095,Parker,MILLER,Male,21.0,San Diego,usa,2024-03-11,new
+C00096,Casey,Lewis,FEMALE,42.0,Toronto,Canada,2022-11-27,REGULAR
+C00097,Sophia,Miller,Non-binary,31.0,Toronto,Canada,2024-01-21,regular
+C00098,  Rowan ,Clark,Male,39.0,Manchester,United Kingdom,2024-10-21,  Regular 
+C00099,  Sophia ,smith,Male,20.0,Manchester,UNITED KINGDOM,2024-06-12,Loyal
+C00100,Jamie,garcia,Male,37.0,Phoenix,usa,2022-09-20,regular
+C00101,Morgan,  Williams ,Female,55.0,Houston,  USA ,2023-04-14,  Loyal 
+C00102,jordan,jones,Male,18.0,Austin,USA,2022-11-21,New
+C00103,REESE,  Smith ,Male,44.0,  Houston ,USA,2025-04-05,Regular
+C00104,PARKER,lee,male,54.0,Chicago,usa,2023-03-01,new
+C00105,Drew,Anderson,Female,25.0,Chicago,USA,2024-11-20,Loyal
+C00106,OLIVIA,Martin,female,26.0,Vancouver,canada,2024-09-14,New
+C00107,Quinn,Miller,Male,18.0,Philadelphia,USA,2024-06-21,loyal
+C00108,Taylor,brown,  Female ,41.0,MANCHESTER,United Kingdom,2022-07-30,New
+C00109,ethan,Martinez,Male,18.0,Chicago,USA,2022-08-19,vip
+C00110,Noah,Walker,Female,36.0,philadelphia,USA,2023-12-23,New
+C00111,Jamie,MARTINEZ,Female,20.0,toronto,CANADA,2023-11-08,Regular
+C00112,Ethan,Clark,Female,22.0,VANCOUVER,Canada,2025-01-27,Regular
+C00113,Riley,johnson,Female,26.0,Philadelphia,USA,2022-06-11,Regular
+C00114,  Riley ,Moore,Female,22.0,philadelphia,usa,2022-04-30,loyal
+C00115,Reese,Jones,Male,45.0,Seattle,  USA ,2023-04-27,VIP
+C00116,Drew,Clark,Female,46.0,Dallas,usa,2023-04-23,VIP
+C00117,Cameron,  Clark ,Male,18.0,Austin,USA,2024-01-30,Regular
+C00118,Skyler,Hall,Female,50.0,Phoenix,USA,2023-02-19,Regular
+C00119,olivia,Hall,Male,56.0,Toronto,  Canada ,2025-01-18,New
+C00120,AVERY,Walker,male,18.0,Manchester,United Kingdom,2023-11-07,new
+C00121,Alex,Lewis,female,18.0,Manchester,  United Kingdom ,2023-11-10,  Loyal 
+C00122,Emma,Hall,female,47.0,Vancouver,  Canada ,2024-11-19,New
+C00123,Parker,williams,Male,45.0,london,United Kingdom,2022-05-23,Regular
+C00124,Drew,Thomas,Male,50.0,Dallas,USA,2024-03-12,Regular
+C00125,Riley,Wilson,  Male ,44.0,AUSTIN,usa,2025-02-10,REGULAR
+C00126,Parker,  Jones ,Male,28.0,Philadelphia,  USA ,2023-10-04,Regular
+C00127,Sophia,garcia,Female,31.0,Phoenix,USA,2022-03-13,Loyal
+C00128,Jordan,Lee,Non-binary,54.0,MANCHESTER,united kingdom,2022-08-16,  VIP 
+C00129,Emma,Walker,male,57.0,AUSTIN,USA,2024-08-12,VIP
+C00130,Quinn,Williams,Male,29.0,London,United Kingdom,2022-04-18,Regular
+C00131,Riley,  Davis ,Non-binary,33.0,London,United Kingdom,2023-09-11,VIP
+C00132,Hayden,Moore,Male,18.0,  Chicago ,USA,2024-01-22,Loyal
+C00133,  Casey ,clark,Male,56.0,SAN DIEGO,USA,2023-03-30,Regular
+C00134,Casey,Martin,Female,41.0,Vancouver,Canada,2025-01-29,  Loyal 
+C00135,Drew,Hall,FEMALE,41.0,  Los Angeles ,USA,2022-03-22,regular
+C00136,drew,martin,FEMALE,67.0,HOUSTON,USA,2024-02-17,NEW
+C00137,Maya,anderson,MALE,20.0,Toronto,canada,2023-05-26,VIP
+C00138,riley,Jones,  Female ,32.0,Philadelphia,USA,2024-12-09,Regular
+C00139,ETHAN,Clark,Female,40.0,Chicago,USA,2022-07-30,Loyal
+C00140,Maya,jones,Male,30.0,Vancouver,Canada,2024-07-27,New
+C00141,Drew,Walker,Female,45.0,Houston,USA,2024-06-21,Regular
+C00142,Olivia,thomas,Non-binary,34.0,  Dallas ,usa,2024-02-11,VIP
+C00143,Jordan,Martinez,Male,22.0,Toronto,Canada,2023-08-17,new
+C00144,emma,Williams,Female,55.0,  New York ,USA,2024-12-03,VIP
+C00145,Alex,  Martin ,female,29.0,Austin,USA,2022-03-11,new
+C00146,Jamie,garcia,Female,22.0,Manchester,United Kingdom,2024-03-24,Loyal
+C00147,jamie,anderson,Female,51.0,  Seattle ,USA,2023-03-30,Loyal
+C00148,Reese,williams,Female,25.0,London,United Kingdom,2023-04-20,loyal
+C00149,  Skyler ,Brown,Male,24.0,dallas,USA,2023-05-10,Regular
+C00150,Riley,jones,male,41.0,Los Angeles,USA,2022-12-14,New
+C00151,Sophia,Rodriguez,Female,38.0,new york,USA,2024-10-13,  Regular 
+C00152,Emma,wilson,Female,39.0,Austin,usa,2022-03-02,  Loyal 
+C00153,noah,brown,male,32.0,Los Angeles,USA,2023-09-25,Regular
+C00154,Reese,  Clark ,FEMALE,32.0,Seattle,USA,2024-08-02,regular
+C00155,  Mason ,Brown,Male,53.0,San Diego,USA,2025-03-27,loyal
+C00156,Jamie,thomas,female,18.0,Los Angeles,USA,2025-03-21,loyal
+C00157,AVERY,Miller,Female,31.0,Manchester,United Kingdom,2023-11-08,  New 
+C00158,Jordan,wilson,Male,43.0,london,United Kingdom,2024-11-05,Loyal
+C00159,AVERY,williams,Male,32.0,PHILADELPHIA,USA,2024-02-02,vip
+C00160,Liam,  Williams ,  Male ,31.0,Vancouver,Canada,2022-06-19,Regular
+C00161,  Taylor ,Johnson,Male,38.0,CHICAGO,usa,2022-03-30,NEW
+C00162,Reese,Martin,female,39.0,San Diego,USA,2023-02-20,loyal
+C00163,alex,lewis,Female,27.0,  Seattle ,USA,2022-04-04,Regular
+C00164,JAMIE,RODRIGUEZ,FEMALE,27.0,HOUSTON,USA,2024-01-03,Regular
+C00165,Quinn,miller,female,32.0,new york,USA,2023-06-14,New
+C00166,Rowan,Hall,Male,39.0,Los Angeles,  USA ,2023-09-27,VIP
+C00167,Drew,Anderson,Female,41.0,dallas,USA,2022-08-06,VIP
+C00168,  Hayden ,HALL,FEMALE,32.0,houston,USA,2022-07-20,  New 
+C00169,reese,Davis,Female,40.0,Manchester,  United Kingdom ,2025-04-13,  Loyal 
+C00170,reese,Rodriguez,male,46.0,Los Angeles,  USA ,2025-01-24,  Regular 
+C00171,Ethan,Smith,Male,40.0,London,united kingdom,2023-01-21,Loyal
+C00172,Alex,Wilson,female,23.0,Philadelphia,USA,2024-10-17,New
+C00173,Skyler,Smith,female,43.0,Houston,USA,2022-03-07,New
+C00174,jordan,Williams,Male,41.0,Philadelphia,USA,2022-01-14,LOYAL
+C00175,Rowan,Anderson,Female,47.0,Chicago,USA,2022-12-27,VIP
+C00176,Parker,thomas,Male,27.0,Phoenix,USA,2024-07-20,Regular
+C00177,Casey,johnson,Male,45.0,London,  United Kingdom ,2022-08-01,  Regular 
+C00178,  Avery ,  Brown ,Male,18.0,Dallas,USA,2024-12-23,Loyal
+C00179,HAYDEN,MARTIN,Male,37.0,Austin,  USA ,2022-04-01,NEW
+C00180,Cameron,  Martin ,Male,58.0,New York,usa,2023-07-11,New
+C00181,Rowan,  Johnson ,Female,28.0,Austin,USA,2024-04-11,VIP
+C00182,Olivia,Smith,Male,22.0,TORONTO,Canada,2024-10-11,new
+C00183,Drew,Brown,Female,32.0,Seattle,USA,2024-04-05,New
+C00184,Avery,Miller,Female,44.0,Philadelphia,usa,2024-02-21,Regular
+C00185,Reese,Thomas,Female,43.0,  Vancouver ,Canada,2023-09-11,Regular
+C00186,olivia,  Wilson ,Non-binary,29.0,Houston,USA,2024-01-29,New
+C00187,Mason,Williams,  Female ,46.0,Los Angeles,USA,2024-10-08,  New 
+C00188,Jamie,  Wilson ,  Male ,39.0,Manchester,united kingdom,2023-05-24,Regular
+C00189,Jamie,  Miller ,Female,32.0,Los Angeles,USA,2023-09-29,LOYAL
+C00190,Riley,Wilson,Male,20.0,san diego,USA,2023-03-03,Regular
+C00191,Ethan,Anderson,female,38.0,new york,  USA ,2023-08-17,Regular
+C00192,  Noah ,Martinez,Male,35.0,Chicago,USA,2023-02-14,  Loyal 
+C00193,Jamie,Lee,Female,21.0,Austin,USA,2022-10-16,New
+C00194,Alex,jones,  Non-binary ,36.0,Phoenix,USA,2022-08-31,new
+C00195,olivia,brown,Male,27.0,New York,  USA ,2023-06-06,loyal
+C00196,Taylor,moore,male,27.0,New York,USA,2024-07-13,Regular
+C00197,Parker,lewis,female,48.0,Seattle,USA,2023-05-26,New
+C00198,Jamie,Lee,female,39.0,  San Diego ,usa,2023-02-27,  Regular 
+C00199,Emma,anderson,Male,33.0,Austin,USA,2022-07-23,NEW
+C00200,jordan,Smith,FEMALE,26.0,  Houston ,usa,2022-03-23,Regular
+C00201,ALEX,Martinez,  Female ,45.0,houston,USA,2023-06-16,  Regular 
+C00202,  Taylor ,Moore,Female,34.0,London,united kingdom,2025-02-10,New
+C00203,Maya,Williams,Male,24.0,san diego,usa,2024-02-24,New
+C00204,Alex,Martinez,Female,40.0,Vancouver,Canada,2022-12-23,REGULAR
+C00205,Quinn,Hall,  Male ,34.0,  Phoenix ,usa,2024-07-15,Regular
+C00206,  Parker ,Clark,Male,38.0,Seattle,USA,2023-07-05,regular
+C00207,skyler,anderson,Female,45.0,austin,USA,2024-10-07,Regular
+C00208,RILEY,Miller,male,26.0,New York,  USA ,2022-09-03,REGULAR
+C00209,Rowan,MOORE,Female,53.0,  Austin ,usa,2022-02-17,Regular
+C00210,Drew,Lee,male,18.0,Houston,USA,2023-09-19,Regular
+C00211,Cameron,Williams,Male,23.0,Toronto,Canada,2024-07-05,New
+C00212,Mason,Williams,Male,52.0,Philadelphia,USA,2023-11-20,NEW
+C00213,Emma,Moore,FEMALE,32.0,CHICAGO,USA,2022-03-24,regular
+C00214,Emma,lewis,Female,42.0,seattle,USA,2022-03-09,New
+C00215,mason,Walker,MALE,42.0,London,United Kingdom,2022-03-04,New
+C00216,Reese,Moore,Female,18.0,Phoenix,USA,2023-01-02,REGULAR
+C00217,Emma,Anderson,  Male ,48.0,manchester,United Kingdom,2022-01-11,New
+C00218,Olivia,  Miller ,Female,57.0,Phoenix,USA,2023-12-16,regular
+C00219,olivia,Jones,Female,58.0,SEATTLE,  USA ,2022-10-24,Loyal
+C00220,Reese,Davis,  Female ,23.0,Chicago,usa,2022-10-12,Regular
+C00221,Ethan,JOHNSON,male,48.0,Chicago,USA,2024-04-10,LOYAL
+C00222,SOPHIA,rodriguez,Non-binary,18.0,Chicago,USA,2023-06-09,Regular
+C00223,Jordan,LEE,MALE,28.0,NEW YORK,USA,2023-12-04,Regular
+C00224,Taylor,HALL,Female,18.0,TORONTO,canada,2024-11-13,New
+C00225,Rowan,CLARK,Male,32.0,Manchester,United Kingdom,2024-11-02,Regular
+C00226,Sophia,Walker,Male,34.0,london,United Kingdom,2022-05-07,Regular
+C00227,Mason,hall,Male,47.0,london,United Kingdom,2025-01-12,Regular
+C00228,maya,Martin,  Male ,32.0,AUSTIN,USA,2022-11-29,VIP
+C00229,Taylor,Miller,Female,27.0,London,United Kingdom,2024-09-30,New
+C00230,Skyler,  Hall ,MALE,18.0,TORONTO,CANADA,2025-01-01,Loyal
+C00231,sophia,Williams,Male,49.0,New York,USA,2023-03-29,Regular
+C00232,Quinn,Thomas,Male,36.0,  London ,United Kingdom,2023-01-19,VIP
+C00233,Avery,Lewis,male,42.0,Manchester,United Kingdom,2022-02-07,New
+C00234,  Taylor ,Davis,male,45.0,Toronto,CANADA,2022-01-19,regular
+C00235,Taylor,Garcia,Female,33.0,Manchester,United Kingdom,2024-09-30,VIP
+C00236,quinn,Lee,  Female ,18.0,Los Angeles,  USA ,2024-02-23,  Loyal 
+C00237,Quinn,Martin,Female,18.0,SAN DIEGO,USA,2024-06-23,regular
+C00238,liam,Johnson,female,57.0,  London ,united kingdom,2022-11-22,  Regular 
+C00239,Casey,Williams,Female,67.0,Phoenix,USA,2023-05-22,vip
+C00240,Skyler,Jones,Male,50.0,dallas,USA,2023-07-12,regular
+C00241,JAMIE,WALKER,  Male ,44.0,houston,usa,2024-08-16,Loyal
+C00242,Sophia,Wilson,Male,40.0,London,United Kingdom,2022-05-08,regular
+C00243,Ethan,Davis,Female,18.0,Philadelphia,USA,2023-07-15,New
+C00244,Liam,moore,Female,35.0,TORONTO,Canada,2024-08-18,LOYAL
+C00245,  Jamie ,davis,non-binary,46.0,chicago,USA,2023-04-03,Regular
+C00246,Emma,smith,Male,35.0,Manchester,United Kingdom,2023-04-11,REGULAR
+C00247,Mason,clark,Female,30.0,Vancouver,Canada,2022-06-17,New
+C00248,Liam,rodriguez,Male,32.0,london,United Kingdom,2022-07-21,Regular
+C00249,Hayden,Anderson,MALE,44.0,Chicago,usa,2023-07-07,Regular
+C00250,olivia,Brown,Male,54.0,CHICAGO,usa,2022-09-05,Regular
+C00251,ethan,WILSON,MALE,26.0,Dallas,USA,2024-04-18,Loyal
+C00252,SOPHIA,  Johnson ,female,37.0,Austin,usa,2024-10-06,Regular
+C00253,Skyler,Wilson,FEMALE,54.0,Seattle,USA,2022-06-12,REGULAR
+C00254,Reese,Wilson,  Male ,60.0,Seattle,USA,2024-09-30,VIP
+C00255,  Maya ,Smith,Male,18.0,Dallas,USA,2023-08-14,Loyal
+C00256,morgan,Jones,Female,39.0,London,United Kingdom,2024-04-12,  New 
+C00257,Jamie,  Lewis ,Male,30.0,toronto,CANADA,2025-02-21,Regular
+C00258,parker,LEE,Male,72.0,London,united kingdom,2024-03-31,Regular
+C00259,Parker,Davis,female,38.0,Dallas,USA,2023-12-07,new
+C00260,  Alex ,Martinez,Male,45.0,Philadelphia,USA,2024-03-04,Loyal
+C00261,Quinn,  Moore ,FEMALE,18.0,Philadelphia,USA,2023-10-31,New
+C00262,Casey,Miller,Female,48.0,London,United Kingdom,2023-09-27,New
+C00263,Avery,Martin,Non-binary,18.0,  Philadelphia ,USA,2022-06-02,  VIP 
+C00264,Riley,  Williams ,  Female ,38.0,PHILADELPHIA,  USA ,2023-04-06,Regular
+C00265,SOPHIA,Lewis,Male,35.0,Philadelphia,usa,2022-06-29,Regular
+C00266,Noah,LEWIS,Female,46.0,Houston,USA,2022-07-13,VIP
+C00267,Rowan,MARTIN,Female,24.0,Dallas,USA,2024-11-24,  New 
+C00268,Casey,Moore,female,52.0,vancouver,Canada,2022-12-07,loyal
+C00269,Morgan,Brown,Female,29.0,chicago,  USA ,2023-02-08,Loyal
+C00270,Rowan,Miller,Male,31.0,TORONTO,Canada,2023-01-20,  New 
+C00271,REESE,MOORE,Male,42.0,Manchester,United Kingdom,2024-05-02,Loyal
+C00272,Casey,Walker,male,49.0,Toronto,Canada,2022-07-12,New
+C00273,  Skyler ,lee,Male,18.0,Vancouver,canada,2022-04-28,New
+C00274,taylor,garcia,MALE,43.0,DALLAS,  USA ,2022-12-18,New
+C00275,Alex,Davis,Male,39.0,Austin,usa,2024-06-09,New
+C00276,Quinn,Davis,NON-BINARY,64.0,Austin,USA,2022-11-01,LOYAL
+C00277,quinn,rodriguez,Non-binary,36.0,  London ,United Kingdom,2023-06-21,vip
+C00278,taylor,Thomas,Male,58.0,San Diego,USA,2024-01-08,Regular
+C00279,Casey,Johnson,FEMALE,48.0,Los Angeles,  USA ,2023-06-20,loyal
+C00280,  Noah ,Moore,Male,47.0,Dallas,USA,2023-02-09,loyal
+C00281,Olivia,Martinez,male,31.0,vancouver,  Canada ,2023-06-29,Regular
+C00282,Jordan,Thomas,Male,27.0,london,UNITED KINGDOM,2022-11-06,NEW
+C00283,Alex,Smith,FEMALE,37.0,Austin,USA,2025-01-30,Regular
+C00284,Maya,Moore,Female,50.0,Toronto,Canada,2022-07-14,New
+C00285,Maya,Jones,FEMALE,40.0,austin,USA,2024-12-17,vip
+C00286,Quinn,Martinez,MALE,18.0,NEW YORK,usa,2025-04-10,Regular
+C00287,Avery,Clark,,31.0,  Phoenix ,USA,2022-05-29,
+C00288,MASON,JOHNSON,Female,61.0,Los Angeles,  USA ,2023-12-22,NEW
+C00289,NOAH,miller,Female,38.0,  Chicago ,USA,2022-02-18,VIP
+C00290,Riley,walker,Female,29.0,Vancouver,Canada,2024-05-22,NEW
+C00291,Skyler,Anderson,male,43.0,  Houston ,USA,2022-04-23,  Regular 
+C00292,Parker,Jones,FEMALE,44.0,Vancouver,Canada,2022-05-12,new
+C00293,Cameron,Johnson,male,61.0,Houston,usa,2023-02-01,NEW
+C00294,Riley,Brown,Male,28.0,San Diego,  USA ,2023-06-12,Regular
+C00295,cameron,  Walker ,Female,51.0,Houston,usa,2023-11-07,regular
+C00296,Drew,Rodriguez,female,18.0,Phoenix,USA,2022-11-22,VIP
+C00297,Jordan,Smith,Female,39.0,  New York ,USA,2023-07-27,  Regular 
+C00298,ROWAN,anderson,Male,52.0,Phoenix,USA,2024-04-24,Regular
+C00299,Jamie,CLARK,Female,51.0,New York,USA,2024-02-06,New
+C00300,  Drew ,Davis,Female,30.0,Dallas,USA,2024-06-26,  Regular 
+C00301,Noah,Jones,  Female ,31.0,Los Angeles,USA,2022-01-31,New
+C00302,Jordan,Johnson,Female,42.0,san diego,USA,2022-04-13,loyal
+C00303,Quinn,  Anderson ,Female,29.0,Manchester,United Kingdom,2022-09-25,Loyal
+C00304,Ethan,brown,Female,37.0,DALLAS,usa,2023-02-13,New
+C00305,Olivia,Wilson,Female,28.0,London,United Kingdom,2022-05-20,REGULAR
+C00306,Maya,Garcia,Female,24.0,CHICAGO,USA,2023-12-04,Regular
+C00307,ethan,Smith,Female,45.0,New York,  USA ,2022-07-15,New
+C00308,Emma,WILSON,  Male ,46.0,Los Angeles,USA,2022-09-01,VIP
+C00309,mason,Lewis,FEMALE,40.0,Houston,usa,2025-01-17,New
+C00310,ethan,Rodriguez,Male,32.0,San Diego,USA,2023-09-12,Loyal
+C00311,ALEX,Johnson,male,18.0,SAN DIEGO,USA,2024-08-02,New
+C00312,reese,moore,Male,18.0,Phoenix,USA,2025-01-14,New
+C00313,Alex,Anderson,Female,21.0,manchester,United Kingdom,2023-12-17,REGULAR
+C00314,olivia,Smith,Female,46.0,seattle,  USA ,2024-04-10,  Regular 
+C00315,Avery,Martinez,female,31.0,New York,USA,2024-08-05,Loyal
+C00316,Mason,Lee,Male,18.0,  Vancouver ,  Canada ,2023-10-25,Regular
+C00317,parker,WALKER,MALE,59.0,Houston,USA,2023-11-07,Loyal
+C00318,Avery,davis,male,39.0,manchester,United Kingdom,2022-06-04,Loyal
+C00319,AVERY,Smith,MALE,44.0,  Philadelphia ,USA,2023-11-12,  Regular 
+C00320,mason,Walker,male,34.0,houston,USA,2024-01-02,Loyal
+C00321,Reese,walker,Male,37.0,Vancouver,Canada,2022-07-04,REGULAR
+C00322,Liam,Clark,Male,39.0,Phoenix,USA,2022-07-05,New
+C00323,Drew,jones,Male,34.0,Philadelphia,usa,2024-10-19,VIP
+C00324,Sophia,Wilson,Male,50.0,dallas,usa,2024-05-03,Regular
+C00325,emma,Hall,Female,41.0,dallas,USA,2022-06-18,regular
+C00326,jordan,THOMAS,male,40.0,Chicago,usa,2023-04-28,Loyal
+C00327,liam,Martinez,non-binary,36.0,  San Diego ,USA,2022-04-15,Regular
+C00328,Morgan,Rodriguez,Female,26.0,Houston,USA,2025-01-27,Regular
+C00329,Rowan,Anderson,Female,20.0,DALLAS,USA,2024-04-13,Loyal
+C00330,Emma,LEE,Male,58.0,  Chicago ,USA,2024-11-28,Regular
+C00331,rowan,johnson,Male,43.0,san diego,USA,2022-09-17,New
+C00332,Olivia,garcia,Female,44.0,Seattle,USA,2022-10-24,Regular
+C00333,morgan,Wilson,male,45.0,Dallas,USA,2022-03-10,Regular
+C00334,Morgan,Lewis,Female,30.0,phoenix,USA,2023-03-08,Regular
+C00335,JAMIE,Smith,Male,50.0,Phoenix,  USA ,2022-07-25,New
+C00336,Quinn,Thomas,Male,28.0,Phoenix,USA,2022-04-21,New
+C00337,Ethan,Hall,Female,42.0,Toronto,CANADA,2024-04-01,new
+C00338,olivia,lewis,male,53.0,Chicago,USA,2024-10-19,VIP
+C00339,emma,  Lee ,FEMALE,36.0,  Seattle ,  USA ,2024-08-17,Regular
+C00340,  Hayden ,JONES,Male,47.0,Seattle,usa,2022-11-03,New
+C00341,Taylor,Lewis,Female,35.0,New York,usa,2024-11-17,Loyal
+C00342,Cameron,Smith,Non-binary,63.0,Philadelphia,USA,2025-01-18,new
+C00343,REESE,  Garcia ,NON-BINARY,22.0,vancouver,Canada,2024-01-27,REGULAR
+C00344,  Jordan ,moore,Male,35.0,  Austin ,  USA ,2022-04-12,Loyal
+C00345,Cameron,Moore,Female,36.0,LONDON,united kingdom,2023-01-25,Regular
+C00346,Jamie,Johnson,Female,41.0,NEW YORK,  USA ,2023-01-10,new
+C00347,Hayden,Jones,,,,united kingdom,2022-03-15,
+C00348,Skyler,Wilson,Female,28.0,PHILADELPHIA,USA,2024-05-17,REGULAR
+C00349,Quinn,JOHNSON,female,35.0,TORONTO,CANADA,2023-06-12,REGULAR
+C00350,Rowan,DAVIS,Female,47.0,New York,USA,2024-05-28,VIP
+C00351,rowan,WILLIAMS,Female,43.0,SAN DIEGO,USA,2023-06-10,  New 
+C00352,Alex,Brown,Female,55.0,Dallas,  USA ,2024-01-15,Regular
+C00353,Avery,CLARK,MALE,18.0,  Chicago ,USA,2023-05-18,  VIP 
+C00354,Emma,WILSON,Male,50.0,LOS ANGELES,USA,2022-06-20,VIP
+C00355,Morgan,MARTIN,Male,32.0,london,united kingdom,2024-08-30,New
+C00356,Liam,Clark,Female,34.0,Seattle,USA,2024-11-04,Regular
+C00357,Casey,Garcia,Male,45.0,San Diego,  USA ,2025-01-12,Loyal
+C00358,Rowan,Thomas,FEMALE,73.0,Vancouver,Canada,2023-08-20,Regular
+C00359,Riley,Jones,female,32.0,Vancouver,  Canada ,2024-11-24,  Regular 
+C00360,Noah,  Jones ,Female,45.0,Toronto,CANADA,2025-04-01,New
+C00361,Cameron,Moore,  Female ,41.0,Manchester,United Kingdom,2022-07-09,New
+C00362,Riley,MOORE,Female,22.0,Austin,USA,2023-08-16,New
+C00363,  Casey ,  Martinez ,Female,46.0,San Diego,USA,2025-04-10,Regular
+C00364,Parker,Thomas,Male,31.0,Vancouver,Canada,2024-05-09,Regular
+C00365,Morgan,  Hall ,Female,46.0,Philadelphia,USA,2022-07-26,Regular
+C00366,Noah,  Rodriguez ,  Male ,43.0,PHOENIX,USA,2023-01-13,  New 
+C00367,REESE,Jones,Female,54.0,Philadelphia,usa,2023-10-18,Regular
+C00368,  Olivia ,Lee,Female,50.0,DALLAS,  USA ,2023-07-31,NEW
+C00369,hayden,Miller,Male,27.0,  Chicago ,USA,2024-10-16,Regular
+C00370,rowan,MOORE,Male,42.0,SAN DIEGO,USA,2022-12-04,New
+C00371,AVERY,Rodriguez,Female,43.0,LOS ANGELES,USA,2023-11-20,Regular
+C00372,Sophia,Brown,female,29.0,London,United Kingdom,2022-03-29,Regular
+C00373,ROWAN,Wilson,Male,53.0,  Houston ,USA,2024-12-22,REGULAR
+C00374,Noah,miller,Male,40.0,New York,USA,2023-01-21,loyal
+C00375,  Alex ,wilson,  Female ,31.0,Manchester,United Kingdom,2024-08-15,regular
+C00376,ETHAN,Johnson,Male,37.0,dallas,USA,2023-05-28,loyal
+C00377,Quinn,Johnson,Female,30.0,Austin,USA,2023-04-05,Regular
+C00378,Reese,Martin,Male,29.0,San Diego,USA,2023-11-29,Regular
+C00379,EMMA,Smith,Female,56.0,  Dallas ,USA,2022-10-26,  Regular 
+C00380,Alex,  Miller ,male,51.0,Houston,USA,2024-01-05,Loyal
+C00381,Sophia,Walker,Male,18.0,San Diego,usa,2022-06-10,Loyal
+C00382,reese,Moore,female,18.0,Manchester,united kingdom,2022-07-30,new
+C00383,Riley,MARTIN,Female,50.0,Houston,USA,2022-08-31,NEW
+C00384,JORDAN,Martinez,Female,35.0,phoenix,USA,2022-08-07,VIP
+C00385,  Hayden ,MOORE,Male,41.0,Manchester,united kingdom,2022-02-09,New
+C00386,skyler,Williams,Male,18.0,Austin,USA,2023-07-26,loyal
+C00387,Cameron,martinez,Female,20.0,  Houston ,USA,2023-09-29,  New 
+C00388,ethan,Walker,female,45.0,toronto,  Canada ,2024-04-03,New
+C00389,Liam,Lewis,Male,53.0,Los Angeles,USA,2022-02-20,Loyal
+C00390,Morgan,Walker,Non-binary,48.0,Toronto,Canada,2024-12-27,Loyal
+C00391,Liam,Brown,Male,45.0,  Dallas ,USA,2023-12-09,Regular
+C00392,Morgan,LEE,male,36.0,chicago,USA,2025-02-01,Regular
+C00393,sophia,lee,Male,22.0,San Diego,USA,2023-04-22,Loyal
+C00394,  Noah ,  Walker ,Female,53.0,New York,USA,2022-05-03,Loyal
+C00395,Reese,Smith,FEMALE,28.0,vancouver,canada,2022-05-30,Loyal
+C00396,Liam,Moore,MALE,27.0,San Diego,USA,2024-02-27,new
+C00397,CASEY,lewis,Female,29.0,Seattle,USA,2025-03-20,Regular
+C00398,Taylor,Walker,Male,32.0,London,United Kingdom,2023-12-10,Regular
+C00399,casey,Wilson,FEMALE,28.0,Phoenix,usa,2025-01-03,Regular
+C00400,Skyler,thomas,female,29.0,houston,USA,2022-08-05,Regular
+C00401,  Drew ,martinez,Female,42.0,toronto,Canada,2023-03-27,Regular
+C00402,Olivia,Garcia,Female,25.0,Manchester,United Kingdom,2022-01-03,Regular
+C00403,Riley,Garcia,male,18.0,Dallas,USA,2022-02-05,new
+C00404,Casey,Martinez,  Male ,18.0,Philadelphia,USA,2022-02-19,New
+C00405,hayden,ANDERSON,Male,23.0,Houston,USA,2025-03-14,New
+C00406,Liam,  Davis ,Female,33.0,SEATTLE,  USA ,2023-01-28,Regular
+C00407,ETHAN,Johnson,Male,61.0,los angeles,  USA ,2022-02-18,New
+C00408,Skyler,Davis,Male,47.0,London,United Kingdom,2024-11-03,loyal
+C00409,Mason,Smith,male,41.0,Chicago,USA,2023-03-06,New
+C00410,Drew,Lee,Male,31.0,Vancouver,canada,2023-05-09,New
+C00411,Taylor,lewis,Female,42.0,austin,usa,2022-12-25,REGULAR
+C00412,HAYDEN,Clark,Male,35.0,New York,USA,2022-10-09,Loyal
+C00413,Skyler,Williams,  Female ,19.0,New York,USA,2023-03-16,  Loyal 
+C00414,Jamie,JONES,FEMALE,38.0,chicago,usa,2022-03-26,LOYAL
+C00415,  Avery ,Hall,Male,42.0,philadelphia,USA,2022-10-19,Loyal
+C00416,hayden,Clark,Male,28.0,London,United Kingdom,2022-07-15,Regular
+C00417,maya,MARTIN,Male,43.0,SEATTLE,usa,2025-03-23,Loyal
+C00418,Drew,  Rodriguez ,Female,25.0,London,UNITED KINGDOM,2022-09-11,  Loyal 
+C00419,MASON,martin,Female,28.0,seattle,USA,2023-01-22,REGULAR
+C00420,Drew,Anderson,Female,50.0,  Toronto ,CANADA,2022-06-13,regular
+C00421,taylor,Lewis,Female,51.0,Dallas,USA,2023-02-02,REGULAR
+C00422,JORDAN,Brown,Female,42.0,Manchester,United Kingdom,2022-07-31,  Regular 
+C00423,Sophia,clark,Male,18.0,seattle,usa,2023-07-11,New
+C00424,HAYDEN,Clark,Female,44.0,manchester,United Kingdom,2025-01-04,new
+C00425,Jamie,Hall,Male,18.0,Seattle,USA,2022-02-11,new
+C00426,sophia,  Miller ,Female,43.0,toronto,CANADA,2024-06-03,New
+C00427,casey,RODRIGUEZ,Female,34.0,toronto,  Canada ,2023-04-25,Loyal
+C00428,Cameron,Clark,Female,47.0,Toronto,  Canada ,2022-12-23,Regular
+C00429,Riley,Johnson,Female,40.0,New York,USA,2023-08-31,Regular
+C00430,Liam,Lee,Male,18.0,  Seattle ,usa,2023-05-08,NEW
+C00431,JORDAN,Anderson,Male,48.0,Chicago,USA,2022-09-09,New
+C00432,Emma,Jones,  Male ,31.0,Philadelphia,  USA ,2023-09-28,New
+C00433,Sophia,Martinez,Female,34.0,London,United Kingdom,2025-01-11,REGULAR
+C00434,Skyler,Smith,Female,18.0,New York,USA,2023-06-20,Regular
+C00435,Mason,davis,female,36.0,SEATTLE,USA,2025-03-06,Loyal
+C00436,Jamie,Jones,female,39.0,Toronto,Canada,2022-08-06,VIP
+C00437,DREW,Johnson,Female,41.0,PHOENIX,USA,2023-05-06,  Loyal 
+C00438,Parker,Martin,MALE,41.0,SEATTLE,USA,2023-08-24,New
+C00439,Quinn,  Clark ,Male,30.0,phoenix,USA,2024-08-02,new
+C00440,Jordan,clark,Female,52.0,London,United Kingdom,2022-07-07,New
+C00441,skyler,SMITH,Male,27.0,  Los Angeles ,USA,2022-08-31,NEW
+C00442,Avery,Williams,MALE,22.0,Austin,USA,2024-11-29,New
+C00443,Skyler,Wilson,Male,25.0,LONDON,United Kingdom,2024-04-15,Regular
+C00444,Morgan,davis,Male,58.0,Austin,  USA ,2023-02-13,Regular
+C00445,Jamie,Moore,Female,38.0,manchester,United Kingdom,2024-04-10,Regular
+C00446,RILEY,hall,FEMALE,18.0,London,United Kingdom,2023-11-18,Loyal
+C00447,sophia,DAVIS,Male,38.0,London,united kingdom,2024-06-17,Regular
+C00448,Cameron,Miller,MALE,32.0,Chicago,USA,2024-05-09,New
+C00449,CAMERON,wilson,Female,57.0,Toronto,canada,2022-08-14,Loyal
+C00450,OLIVIA,anderson,  Female ,27.0,San Diego,usa,2022-10-01,Regular
+C00451,Cameron,Martin,Female,37.0,Los Angeles,USA,2022-07-10,Loyal
+C00452,Rowan,brown,Male,53.0,Austin,usa,2023-01-16,  Regular 
+C00453,Ethan,Lee,FEMALE,26.0,  Los Angeles ,USA,2022-07-12,New
+C00454,Emma,Moore,Female,45.0,Phoenix,USA,2023-12-16,LOYAL
+C00455,Olivia,moore,MALE,35.0,Houston,USA,2023-06-12,New
+C00456,Noah,Lewis,Male,32.0,manchester,united kingdom,2023-08-31,NEW
+C00457,Skyler,Rodriguez,,,Phoenix,USA,2023-01-22,
+C00458,Riley,anderson,Female,48.0,Houston,USA,2024-11-27,  Loyal 
+C00459,Casey,Thomas,Female,60.0,austin,USA,2025-03-22,Loyal
+C00460,Hayden,Anderson,Female,28.0,Seattle,USA,2022-07-22,Regular
+C00461,Jamie,Rodriguez,  Male ,52.0,Philadelphia,USA,2023-02-17,Regular
+C00462,Noah,Rodriguez,Male,39.0,London,  United Kingdom ,2023-05-16,New
+C00463,Quinn,  Martinez ,MALE,39.0,vancouver,canada,2023-03-14,Loyal
+C00464,Alex,Martin,Female,41.0,vancouver,Canada,2024-09-17,New
+C00465,Olivia,Smith,Male,38.0,TORONTO,Canada,2025-01-16,VIP
+C00466,Hayden,Thomas,  Male ,41.0,Houston,USA,2023-06-12,Regular
+C00467,Emma,Jones,MALE,49.0,Philadelphia,  USA ,2022-02-17,Regular
+C00468,Emma,Anderson,Male,53.0,Phoenix,USA,2024-12-09,Loyal
+C00469,Alex,  Johnson ,Male,27.0,PHILADELPHIA,USA,2022-12-29,Regular
+C00470,Noah,THOMAS,Male,39.0,Phoenix,USA,2024-05-09,New
+C00471,REESE,Anderson,Male,25.0,New York,USA,2023-04-07,regular
+C00472,HAYDEN,MARTIN,  Male ,34.0,Phoenix,usa,2022-05-27,Regular
+C00473,Jamie,Garcia,Female,47.0,Manchester,United Kingdom,2023-07-06,New
+C00474,  Casey ,Miller,Female,34.0,London,United Kingdom,2023-05-01,VIP
+C00475,Taylor,Lee,Female,49.0,london,  United Kingdom ,2023-06-15,New
+C00476,QUINN,Martin,Female,35.0,Phoenix,USA,2022-08-09,Loyal
+C00477,Drew,Rodriguez,Male,41.0,Manchester,united kingdom,2022-08-30,regular
+C00478,Ethan,Clark,Male,44.0,austin,USA,2023-05-27,Regular
+C00479,  Alex ,  Williams ,male,59.0,Toronto,canada,2023-08-12,Loyal
+C00480,NOAH,Lee,Non-binary,18.0,Manchester,united kingdom,2025-02-23,New
+C00481,Alex,thomas,male,32.0,  Vancouver ,Canada,2023-06-23,Regular
+C00482,Taylor,Lee,FEMALE,76.0,Vancouver,Canada,2024-05-21,Regular
+C00483,JAMIE,Moore,  Female ,45.0,Manchester,United Kingdom,2023-02-19,REGULAR
+C00484,Emma,Wilson,Male,18.0,vancouver,canada,2022-06-25,New
+C00485,morgan,MILLER,Male,28.0,San Diego,usa,2024-04-14,Regular
+C00486,ALEX,LEE,  Female ,38.0,VANCOUVER,CANADA,2024-06-17,  New 
+C00487,Sophia,moore,Male,42.0,  Phoenix ,usa,2023-03-13,  Regular 
+C00488,parker,Smith,Non-binary,51.0,HOUSTON,USA,2023-01-14,Loyal
+C00489,noah,JONES,Male,18.0,toronto,Canada,2022-09-20,New
+C00490,Parker,  Rodriguez ,Female,28.0,Philadelphia,USA,2023-04-11,VIP
+C00491,Avery,Thomas,,,,USA,2023-04-07,
+C00492,Jamie,ANDERSON,Female,26.0,London,United Kingdom,2022-08-15,Loyal
+C00493,Drew,WALKER,male,50.0,Manchester,United Kingdom,2025-01-23,Loyal
+C00494,SKYLER,garcia,  Female ,35.0,Vancouver,canada,2022-04-21,regular
+C00495,Noah,Jones,Male,38.0,New York,usa,2024-09-18,VIP
+C00496,Sophia,Smith,FEMALE,24.0,Manchester,UNITED KINGDOM,2024-02-15,Regular
+C00497,Liam,Walker,Male,22.0,Phoenix,USA,2023-09-15,Loyal
+C00498,Casey,Moore,Female,18.0,london,  United Kingdom ,2025-04-13,regular
+C00499,morgan,WILSON,Female,61.0,Vancouver,  Canada ,2023-01-11,Regular
+C00500,Avery,Thomas,male,56.0,Houston,USA,2023-09-01,new
+C00501,Rowan,Johnson,  Female ,34.0,Chicago,USA,2023-07-16,New
+C00502,Parker,Martinez,Male,53.0,Austin,usa,2024-03-19,New
+C00503,cameron,Martinez,Female,23.0,Vancouver,Canada,2022-12-24,Loyal
+C00504,  Hayden ,MARTIN,Female,22.0,New York,USA,2024-01-17,NEW
+C00505,Ethan,Miller,Male,18.0,Houston,  USA ,2024-03-15,Regular
+C00506,Skyler,Anderson,Female,20.0,Austin,USA,2024-11-21,  New 
+C00507,maya,Martinez,FEMALE,60.0,  Austin ,USA,2024-04-17,Loyal
+C00508,Drew,Thomas,Female,36.0,  Austin ,USA,2024-08-07,Regular
+C00509,Drew,  Garcia ,Male,41.0,Dallas,USA,2024-12-12,REGULAR
+C00510,Jordan,WALKER,Female,48.0,Austin,USA,2024-02-22,Loyal
+C00511,Alex,Walker,male,30.0,Houston,USA,2022-01-13,Regular
+C00512,Parker,Rodriguez,Male,22.0,Manchester,united kingdom,2024-03-13,new
+C00513,Quinn,Lee,Female,38.0,New York,USA,2023-11-28,Regular
+C00514,  Jamie ,Lee,Male,40.0,Philadelphia,USA,2024-08-17,New
+C00515,maya,davis,male,45.0,Manchester,United Kingdom,2024-02-28,  New 
+C00516,morgan,davis,Female,24.0,Austin,USA,2023-03-21,Regular
+C00517,riley,Garcia,male,59.0,Austin,  USA ,2023-10-17,loyal
+C00518,Jordan,clark,Male,33.0,austin,USA,2022-03-17,Loyal
+C00519,  Olivia ,Hall,female,57.0,Dallas,USA,2024-04-03,regular
+C00520,jordan,hall,Male,43.0,Phoenix,USA,2024-08-18,new
+C00521,Maya,Martinez,  Male ,36.0,LOS ANGELES,USA,2025-02-16,loyal
+C00522,Ethan,  Smith ,  Non-binary ,32.0,Phoenix,usa,2022-08-08,regular
+C00523,Taylor,Martin,Female,43.0,chicago,  USA ,2023-08-15,Regular
+C00524,Quinn,thomas,male,18.0,Seattle,USA,2023-02-26,Regular
+C00525,MAYA,  Lewis ,Non-binary,18.0,Seattle,USA,2022-04-16,regular
+C00526,Liam,LEE,Female,33.0,MANCHESTER,United Kingdom,2024-09-10,  Loyal 
+C00527,Skyler,lee,Male,29.0,DALLAS,usa,2023-12-28,Regular
+C00528,Olivia,THOMAS,male,49.0,Phoenix,USA,2024-03-25,Regular
+C00529,MAYA,Williams,FEMALE,61.0,Dallas,usa,2022-07-28,LOYAL
+C00530,ALEX,Thomas,Male,52.0,London,United Kingdom,2023-10-22,Regular
+C00531,Jamie,  Williams ,Female,42.0,  Austin ,usa,2024-12-03,Regular
+C00532,jamie,Clark,Male,78.0,Manchester,UNITED KINGDOM,2023-11-29,NEW
+C00533,maya,Martinez,FEMALE,33.0,Manchester,United Kingdom,2024-05-08,Regular
+C00534,Drew,Smith,,,,USA,2024-05-04,
+C00535,jamie,  Hall ,Male,26.0,Philadelphia,usa,2022-04-12,New
+C00536,Emma,Jones,female,59.0,los angeles,USA,2024-09-26,REGULAR
+C00537,  Alex ,Anderson,Female,55.0,austin,usa,2022-05-06,new
+C00538,Alex,Williams,Male,55.0,houston,usa,2024-06-15,Regular
+C00539,Mason,Anderson,Male,43.0,LOS ANGELES,usa,2022-10-27,NEW
+C00540,rowan,Lewis,FEMALE,62.0,AUSTIN,USA,2022-02-14,New
+C00541,Parker,Jones,FEMALE,20.0,Dallas,USA,2024-02-09,New
+C00542,Alex,Johnson,male,40.0,Chicago,USA,2024-07-16,  Regular 
+C00543,mason,Davis,Male,44.0,chicago,USA,2023-02-18,NEW
+C00544,Cameron,Wilson,FEMALE,27.0,  Seattle ,USA,2025-02-14,New
+C00545,hayden,Davis,Female,44.0,Toronto,Canada,2024-09-09,LOYAL
+C00546,emma,DAVIS,FEMALE,21.0,Manchester,United Kingdom,2024-07-01,loyal
+C00547,  Noah ,Wilson,male,58.0,Dallas,USA,2024-12-07,  VIP 
+C00548,Riley,Garcia,non-binary,35.0,Chicago,USA,2022-05-30,Regular
+C00549,parker,Clark,Female,60.0,Philadelphia,USA,2025-04-11,New
+C00550,Hayden,Garcia,Female,42.0,chicago,USA,2022-02-03,Loyal
+C00551,Morgan,Hall,Female,36.0,  Houston ,USA,2024-11-10,Regular
+C00552,Riley,Martin,female,47.0,New York,USA,2024-01-22,Loyal
+C00553,Taylor,Williams,Male,51.0,Manchester,United Kingdom,2022-10-17,  Loyal 
+C00554,Cameron,Smith,Male,19.0,toronto,Canada,2024-02-06,  New 
+C00555,Mason,Walker,Female,57.0,Houston,usa,2023-12-22,New
+C00556,Morgan,Jones,Male,28.0,Seattle,USA,2022-03-09,Loyal
+C00557,Reese,MILLER,Female,18.0,  Manchester ,United Kingdom,2024-02-09,New
+C00558,Parker,LEE,MALE,37.0,Chicago,  USA ,2022-04-26,NEW
+C00559,Liam,Walker,Female,47.0,Toronto,  Canada ,2022-12-06,LOYAL
+C00560,Hayden,GARCIA,Male,21.0,NEW YORK,  USA ,2024-12-05,Regular
+C00561,Quinn,JONES,Female,43.0,Dallas,USA,2025-04-03,regular
+C00562,SKYLER,Smith,Male,48.0,Austin,USA,2024-05-13,New
+C00563,jordan,Thomas,Non-binary,46.0,Toronto,CANADA,2022-06-28,Regular
+C00564,jamie,wilson,Female,59.0,Los Angeles,USA,2022-02-08,NEW
+C00565,Riley,Walker,Female,18.0,Philadelphia,USA,2022-09-17,Regular
+C00566,Parker,Hall,Female,48.0,SAN DIEGO,usa,2024-09-09,Loyal
+C00567,Skyler,Brown,  Female ,27.0,Manchester,United Kingdom,2024-08-08,new
+C00568,Riley,  Garcia ,Male,54.0,Chicago,usa,2024-12-31,Regular
+C00569,Jordan,Davis,Male,32.0,Seattle,USA,2024-10-03,Loyal
+C00570,AVERY,MOORE,Male,35.0,Vancouver,Canada,2022-09-10,New
+C00571,Emma,Jones,MALE,59.0,  Manchester ,  United Kingdom ,2025-03-08,Regular
+C00572,LIAM,  Lee ,Female,34.0,Los Angeles,USA,2022-12-01,Loyal
+C00573,Maya,Smith,  Male ,41.0,LOS ANGELES,USA,2024-05-01,Loyal
+C00574,Maya,Hall,Male,18.0,Phoenix,usa,2022-10-05,Regular
+C00575,Quinn,Johnson,female,38.0,Houston,USA,2025-02-23,New
+C00576,  Noah ,Johnson,FEMALE,49.0,AUSTIN,USA,2024-11-22,LOYAL
+C00577,olivia,Davis,Male,28.0,London,United Kingdom,2023-06-04,Loyal
+C00578,Skyler,Walker,Female,29.0,LOS ANGELES,usa,2024-11-09,Regular
+C00579,Mason,Thomas,Male,49.0,PHOENIX,usa,2022-09-03,LOYAL
+C00580,olivia,Wilson,Non-binary,36.0,SAN DIEGO,USA,2022-11-27,New
+C00581,rowan,Martinez,Male,52.0,Philadelphia,USA,2022-07-06,Loyal
+C00582,Noah,Martinez,female,47.0,  Los Angeles ,USA,2024-02-18,VIP
+C00583,parker,Thomas,MALE,33.0,Los Angeles,USA,2024-04-09,New
+C00584,Quinn,Walker,  Female ,78.0,Houston,USA,2023-05-09,Regular
+C00585,Emma,moore,Male,41.0,LONDON,United Kingdom,2024-12-29,REGULAR
+C00586,Olivia,Walker,male,18.0,PHILADELPHIA,USA,2023-08-12,NEW
+C00587,CASEY,Martin,Male,18.0,  London ,united kingdom,2022-11-16,Loyal
+C00588,Rowan,Anderson,Male,60.0,New York,usa,2022-05-19,VIP
+C00589,  Emma ,Martin,Male,71.0,Manchester,UNITED KINGDOM,2024-12-02,loyal
+C00590,Morgan,Moore,Female,42.0,Austin,USA,2023-06-15,loyal
+C00591,  Olivia ,Garcia,male,34.0,London,united kingdom,2022-02-25,New
+C00592,DREW,Lee,Non-binary,52.0,New York,USA,2022-09-10,  Loyal 
+C00593,Alex,Jones,NON-BINARY,25.0,Chicago,USA,2022-04-11,New
+C00594,rowan,Garcia,Male,37.0,manchester,United Kingdom,2024-12-06,Regular
+C00595,noah,davis,Female,37.0,new york,USA,2022-10-16,new
+C00596,Casey,  Williams ,FEMALE,25.0,Seattle,USA,2022-05-22,regular
+C00597,MAYA,Garcia,Male,38.0,  Phoenix ,  USA ,2023-12-29,regular
+C00598,Rowan,Miller,  Female ,18.0,Manchester,United Kingdom,2023-07-29,LOYAL
+C00599,  Parker ,Lee,Female,40.0,Philadelphia,USA,2023-02-23,Loyal
+C00600,Morgan,Thomas,Female,54.0,Philadelphia,USA,2024-11-05,Loyal
+C00601,Mason,Brown,female,42.0,Chicago,USA,2024-10-18,New
+C00602,Ethan,DAVIS,Male,39.0,Chicago,usa,2022-08-30,Regular
+C00603,taylor,Johnson,Male,26.0,SAN DIEGO,USA,2023-04-09,Loyal
+C00604,Avery,  Martin ,Male,37.0,Phoenix,USA,2024-03-03,  Loyal 
+C00605,Olivia,Martin,Male,49.0,dallas,USA,2024-11-26,Regular
+C00606,Emma,Thomas,Male,29.0,london,United Kingdom,2023-09-05,Regular
+C00607,Skyler,Smith,  Female ,40.0,Austin,USA,2024-09-16,Loyal
+C00608,jordan,Davis,Female,34.0,Toronto,Canada,2023-07-02,LOYAL
+C00609,Mason,Lewis,Male,46.0,San Diego,usa,2023-08-16,New
+C00610,skyler,thomas,Male,34.0,Los Angeles,USA,2024-06-06,Regular
+C00611,Parker,garcia,male,32.0,phoenix,usa,2022-11-27,Regular
+C00612,Mason,Jones,Male,32.0,Austin,USA,2024-08-09,New
+C00613,Rowan,Williams,female,33.0,Philadelphia,USA,2024-04-10,regular
+C00614,Ethan,Hall,MALE,34.0,PHOENIX,usa,2022-02-22,Regular
+C00615,Liam,Johnson,Non-binary,37.0,San Diego,USA,2023-12-01,Regular
+C00616,Noah,Anderson,Male,52.0,DALLAS,usa,2024-01-11,regular
+C00617,CAMERON,MOORE,male,31.0,Phoenix,USA,2023-11-30,Regular
+C00618,Skyler,smith,  Male ,47.0,phoenix,USA,2024-11-27,Regular
+C00619,Cameron,DAVIS,Female,48.0,LOS ANGELES,  USA ,2022-08-19,New
+C00620,Avery,martin,male,69.0,San Diego,USA,2022-01-18,  Regular 
+C00621,Quinn,  Jones ,MALE,22.0,HOUSTON,USA,2024-02-03,New
+C00622,Jordan,  Anderson ,,,,Canada,2022-08-31,
+C00623,Casey,Jones,Male,46.0,Vancouver,Canada,2022-05-15,Regular
+C00624,Jordan,Wilson,Female,24.0,Seattle,USA,2024-03-28,Regular
+C00625,Maya,Lewis,  Male ,23.0,Toronto,Canada,2024-02-22,New
+C00626,Skyler,Hall,Female,52.0,San Diego,USA,2022-03-18,  Regular 
+C00627,CAMERON,Clark,male,51.0,  Philadelphia ,USA,2023-01-16,regular
+C00628,ROWAN,johnson,FEMALE,34.0,Houston,usa,2024-06-18,regular
+C00629,Parker,Jones,Male,22.0,Austin,USA,2022-07-22,Regular
+C00630,MAYA,Smith,Female,60.0,Houston,USA,2024-12-22,Regular
+C00631,QUINN,WALKER,Male,58.0,Manchester,UNITED KINGDOM,2024-05-07,LOYAL
+C00632,Drew,  Williams ,Female,47.0,New York,USA,2023-03-14,New
+C00633,Reese,clark,Female,31.0,Houston,USA,2023-11-12,new
+C00634,RILEY,  Thomas ,female,31.0,LONDON,United Kingdom,2025-03-08,Loyal
+C00635,Avery,  Johnson ,male,68.0,LOS ANGELES,USA,2022-11-06,new
+C00636,  Noah ,Wilson,,23.0,Dallas,USA,2023-12-20,Loyal
+C00637,Jordan,Davis,Non-binary,33.0,Dallas,USA,2024-05-11,  VIP 
+C00638,Mason,Anderson,Male,21.0,dallas,USA,2022-05-01,Regular
+C00639,Casey,Wilson,male,34.0,HOUSTON,USA,2024-01-22,New
+C00640,  Casey ,Brown,Male,22.0,San Diego,USA,2023-04-04,VIP
+C00641,morgan,Lewis,Female,40.0,New York,USA,2022-06-18,Regular
+C00642,  Liam ,DAVIS,Male,39.0,los angeles,USA,2023-05-28,Loyal
+C00643,  Mason ,lee,Male,38.0,san diego,usa,2024-08-28,New
+C00644,Riley,martin,MALE,33.0,Los Angeles,USA,2023-11-20,Regular
+C00645,Avery,Clark,Female,40.0,Toronto,Canada,2023-11-18,Regular
+C00646,SOPHIA,johnson,Male,27.0,Manchester,UNITED KINGDOM,2023-09-30,Regular
+C00647,avery,  Jones ,Female,62.0,Seattle,USA,2022-12-16,VIP
+C00648,Morgan,Martinez,FEMALE,35.0,Manchester,UNITED KINGDOM,2024-03-23,regular
+C00649,TAYLOR,williams,Male,34.0,PHILADELPHIA,  USA ,2023-02-12,Loyal
+C00650,liam,Lewis,Female,23.0,London,united kingdom,2025-02-19,  Loyal 
+C00651,Parker,Martinez,Male,52.0,NEW YORK,USA,2023-10-04,Loyal
+C00652,  Taylor ,Anderson,FEMALE,18.0,Philadelphia,USA,2023-01-26,VIP
+C00653,ALEX,Davis,Male,44.0,  Austin ,USA,2023-09-24,new
+C00654,Maya,Miller,Non-binary,40.0,Houston,USA,2023-02-17,Regular
+C00655,rowan,Walker,Male,52.0,PHOENIX,USA,2024-03-01,Regular
+C00656,Casey,LEE,Female,50.0,Houston,  USA ,2022-06-12,New
+C00657,Casey,lee,FEMALE,51.0,los angeles,USA,2023-12-29,New
+C00658,Maya,martin,female,50.0,San Diego,USA,2025-03-30,loyal
+C00659,Rowan,  Miller ,Male,36.0,phoenix,USA,2023-06-22,Regular
+C00660,Hayden,  Miller ,female,30.0,Toronto,Canada,2024-01-25,NEW
+C00661,OLIVIA,WILSON,Male,35.0,Houston,  USA ,2024-01-05,  Regular 
+C00662,Liam,Lewis,female,36.0,PHOENIX,  USA ,2022-08-13,NEW
+C00663,JORDAN,JONES,Male,32.0,New York,USA,2023-07-02,loyal
+C00664,Morgan,Anderson,Male,30.0,toronto,  Canada ,2022-12-03,Regular
+C00665,Alex,  Martinez ,Male,50.0,Seattle,USA,2023-04-17,New
+C00666,Casey,Garcia,MALE,21.0,Austin,  USA ,2024-02-29,Loyal
+C00667,Jamie,Davis,Female,36.0,San Diego,USA,2023-01-12,Loyal
+C00668,Sophia,LEWIS,,,,usa,2023-04-07,
+C00669,Liam,hall,  Male ,51.0,philadelphia,USA,2022-07-23,new
+C00670,Hayden,Hall,Female,38.0,  Phoenix ,USA,2025-02-22,New
+C00671,Olivia,Martinez,Female,25.0,HOUSTON,usa,2022-02-11,regular
+C00672,  Quinn ,Brown,Female,35.0,San Diego,USA,2024-07-12,  Regular 
+C00673,Hayden,CLARK,Female,42.0,toronto,Canada,2024-07-06,regular
+C00674,Drew,Wilson,male,44.0,  Seattle ,USA,2022-08-26,New
+C00675,SOPHIA,Martin,Female,59.0,Manchester,United Kingdom,2024-05-08,  Loyal 
+C00676,ETHAN,Martin,MALE,46.0,Philadelphia,USA,2022-07-04,Loyal
+C00677,Rowan,wilson,FEMALE,28.0,Los Angeles,USA,2024-05-27,  VIP 
+C00678,Sophia,smith,Male,51.0,Austin,USA,2022-08-05,New
+C00679,Reese,  Davis ,  Male ,29.0,san diego,USA,2023-05-25,regular
+C00680,Jamie,  Williams ,non-binary,28.0,philadelphia,usa,2022-01-26,New
+C00681,Reese,JOHNSON,Female,34.0,TORONTO,  Canada ,2023-08-25,regular
+C00682,Rowan,Martin,MALE,38.0,toronto,CANADA,2023-10-17,Regular
+C00683,Avery,Smith,Female,46.0,austin,USA,2023-07-09,New
+C00684,Taylor,Moore,Non-binary,18.0,Seattle,USA,2022-02-24,  New 
+C00685,  Quinn ,Martinez,Male,54.0,Seattle,usa,2023-10-23,REGULAR
+C00686,ALEX,Lewis,female,35.0,  Seattle ,USA,2025-01-08,New
+C00687,parker,WALKER,  Male ,35.0,  New York ,USA,2022-02-13,New
+C00688,  Avery ,Moore,Female,18.0,New York,usa,2022-02-03,VIP
+C00689,  Quinn ,Martin,  Female ,18.0,manchester,United Kingdom,2024-01-12,new
+C00690,Alex,  Rodriguez ,Non-binary,28.0,seattle,  USA ,2023-12-21,loyal
+C00691,jordan,rodriguez,Male,35.0,los angeles,USA,2024-07-11,REGULAR
+C00692,Noah,Miller,Female,53.0,  Chicago ,  USA ,2024-06-09,Loyal
+C00693,EMMA,Walker,Female,18.0,  Philadelphia ,USA,2024-11-30,Regular
+C00694,Avery,THOMAS,Female,35.0,Los Angeles,USA,2024-04-25,loyal
+C00695,Casey,martinez,male,42.0,Vancouver,Canada,2022-09-15,  Regular 
+C00696,Skyler,thomas,FEMALE,39.0,  London ,United Kingdom,2023-06-26,  VIP 
+C00697,Quinn,  Garcia ,,,,USA,2022-11-15,
+C00698,Avery,Miller,Female,30.0,Vancouver,Canada,2024-03-18,Loyal
+C00699,rowan,Jones,Female,50.0,PHOENIX,USA,2022-05-14,Regular
+C00700,Riley,Miller,Male,57.0,Chicago,USA,2024-03-10,Regular
+C00701,Liam,rodriguez,Female,78.0,Houston,USA,2022-08-24,Loyal
+C00702,ROWAN,Lewis,female,35.0,LONDON,United Kingdom,2023-06-10,New
+C00703,Parker,  Anderson ,Male,31.0,NEW YORK,USA,2024-09-06,regular
+C00704,  Emma ,Anderson,Male,45.0,San Diego,USA,2024-10-15,New
+C00705,Sophia,Martinez,Male,52.0,TORONTO,Canada,2024-02-01,New
+C00706,TAYLOR,Lewis,Male,52.0,vancouver,Canada,2023-05-29,VIP
+C00707,  Casey ,martinez,Male,49.0,London,United Kingdom,2024-04-11,Regular
+C00708,Skyler,Lewis,Female,31.0,London,United Kingdom,2024-11-17,Loyal
+C00709,Maya,Garcia,Female,27.0,Toronto,Canada,2025-02-08,Loyal
+C00710,  Hayden ,MOORE,Male,37.0,  New York ,USA,2023-07-01,regular
+C00711,Morgan,BROWN,FEMALE,18.0,San Diego,USA,2025-03-06,LOYAL
+C00712,noah,Rodriguez,Male,32.0,Phoenix,USA,2022-11-19,Regular
+C00713,maya,Brown,female,50.0,New York,usa,2023-11-29,regular
+C00714,Rowan,lewis,Female,29.0,Toronto,CANADA,2023-08-23,New
+C00715,Jordan,Martinez,male,41.0,  Manchester ,United Kingdom,2023-10-13,New
+C00716,Alex,Moore,FEMALE,46.0,Los Angeles,  USA ,2023-03-08,Loyal
+C00717,MORGAN,Martinez,Male,30.0,SEATTLE,  USA ,2023-12-02,REGULAR
+C00718,Sophia,Hall,  Female ,40.0,Dallas,usa,2024-09-21,  New 
+C00719,Mason,Clark,Male,25.0,Toronto,canada,2025-01-20,Loyal
+C00720,Riley,Jones,Male,43.0,HOUSTON,USA,2024-04-11,Regular
+C00721,CASEY,Hall,Male,18.0,Toronto,  Canada ,2022-07-21,New
+C00722,JAMIE,moore,female,44.0,London,United Kingdom,2024-01-07,Loyal
+C00723,Sophia,GARCIA,female,36.0,phoenix,USA,2024-04-09,New
+C00724,Skyler,martin,male,65.0,  Philadelphia ,USA,2022-01-17,New
+C00725,  Ethan ,Thomas,  Male ,30.0,chicago,USA,2024-07-10,  VIP 
+C00726,Taylor,Williams,Female,49.0,Houston,usa,2023-02-11,Loyal
+C00727,AVERY,rodriguez,Male,46.0,PHILADELPHIA,USA,2023-10-17,Loyal
+C00728,avery,Brown,Male,35.0,  Houston ,USA,2024-05-01,New
+C00729,DREW,Miller,Male,41.0,Toronto,Canada,2025-02-28,regular
+C00730,Parker,Jones,female,45.0,  Toronto ,Canada,2024-10-01,REGULAR
+C00731,MASON,walker,MALE,23.0,Houston,USA,2023-04-17,Regular
+C00732,NOAH,Brown,  Male ,35.0,London,United Kingdom,2022-10-07,Loyal
+C00733,Mason,Hall,Non-binary,38.0,Houston,  USA ,2022-09-30,  Regular 
+C00734,Casey,Thomas,  Male ,30.0,Austin,USA,2023-11-24,Regular
+C00735,  Jordan ,rodriguez,Female,28.0,  Toronto ,Canada,2022-02-23,New
+C00736,NOAH,Martinez,Male,31.0,San Diego,USA,2022-02-01,  Loyal 
+C00737,  Noah ,Jones,FEMALE,38.0,Chicago,USA,2023-11-30,New
+C00738,Sophia,Lee,FEMALE,42.0,manchester,united kingdom,2024-04-18,Regular
+C00739,Parker,Rodriguez,Female,32.0,New York,USA,2024-07-12,Regular
+C00740,jamie,Lewis,Male,35.0,LONDON,  United Kingdom ,2022-04-22,new
+C00741,Casey,Moore,Female,38.0,AUSTIN,USA,2023-04-15,  New 
+C00742,  Riley ,Martin,Male,40.0,LONDON,United Kingdom,2024-04-08,Regular
+C00743,quinn,Lewis,  Female ,72.0,HOUSTON,usa,2023-09-04,NEW
+C00744,  Emma ,Clark,Male,53.0,Manchester,United Kingdom,2024-12-20,  New 
+C00745,Jamie,Hall,FEMALE,22.0,Vancouver,  Canada ,2023-03-21,REGULAR
+C00746,Rowan,Martin,female,25.0,vancouver,Canada,2024-10-19,  New 
+C00747,JAMIE,  Brown ,Male,18.0,  Chicago ,USA,2022-07-15,new
+C00748,Taylor,Anderson,  Female ,18.0,New York,  USA ,2024-03-13,VIP
+C00749,Morgan,Smith,FEMALE,54.0,SAN DIEGO,USA,2022-03-04,new
+C00750,Casey,Wilson,  Male ,43.0,  Austin ,  USA ,2023-03-17,Loyal
+C00751,Noah,  Davis ,Male,56.0,Seattle,usa,2022-07-08,  Regular 
+C00752,Alex,Rodriguez,Female,43.0,  Vancouver ,Canada,2023-04-18,Regular
+C00753,Noah,MARTIN,FEMALE,31.0,Manchester,United Kingdom,2022-01-11,VIP
+C00754,Quinn,Lee,MALE,18.0,  Chicago ,usa,2024-06-21,New
+C00755,Avery,  Wilson ,Male,47.0,Phoenix,USA,2023-10-19,Regular
+C00756,Sophia,Lewis,Male,27.0,TORONTO,Canada,2024-04-19,Loyal
+C00757,casey,Davis,Male,51.0,CHICAGO,USA,2022-05-12,regular
+C00758,Reese,Brown,male,28.0,Chicago,USA,2022-01-28,regular
+C00759,maya,Smith,Male,22.0,Los Angeles,  USA ,2022-07-12,New
+C00760,Olivia,Miller,Female,36.0,Phoenix,USA,2023-05-22,regular
+C00761,Quinn,Williams,,,  Philadelphia ,USA,2023-11-11,
+C00762,Hayden,DAVIS,Female,29.0,austin,  USA ,2023-06-22,regular
+C00763,Reese,  Wilson ,Male,23.0,san diego,USA,2024-09-28,NEW
+C00764,Reese,garcia,male,23.0,Los Angeles,USA,2022-04-17,regular
+C00765,Skyler,miller,  Female ,29.0,Dallas,USA,2023-10-24,vip
+C00766,skyler,garcia,Male,40.0,San Diego,USA,2023-05-20,Loyal
+C00767,Emma,Thomas,  Male ,55.0,London,  United Kingdom ,2024-03-27,New
+C00768,jordan,Wilson,MALE,41.0,dallas,USA,2024-02-26,VIP
+C00769,Quinn,Lee,Male,44.0,New York,USA,2023-03-09,regular
+C00770,parker,Williams,Male,35.0,san diego,  USA ,2022-01-24,New
+C00771,Liam,Wilson,Male,32.0,Phoenix,  USA ,2025-01-23,Loyal
+C00772,avery,Lee,Male,42.0,Philadelphia,  USA ,2022-07-14,new
+C00773,Jamie,Garcia,  Male ,30.0,Phoenix,USA,2025-02-26,Regular
+C00774,Cameron,davis,MALE,45.0,HOUSTON,USA,2022-06-13,VIP
+C00775,Sophia,  Clark ,Female,53.0,Manchester,United Kingdom,2022-05-14,  Loyal 
+C00776,cameron,walker,Male,41.0,vancouver,CANADA,2023-10-24,regular
+C00777,MORGAN,martinez,Female,61.0,Vancouver,Canada,2022-12-26,Regular
+C00778,ETHAN,BROWN,male,41.0,  Seattle ,USA,2024-08-10,Regular
+C00779,Jamie,Martinez,Male,63.0,Austin,USA,2023-12-02,Regular
+C00780,Drew,anderson,Female,33.0,AUSTIN,USA,2022-02-22,Regular
+C00781,Quinn,  Jones ,Male,53.0,new york,USA,2022-12-25,Regular
+C00782,MORGAN,Lewis,Male,46.0,Houston,USA,2022-03-25,  Loyal 
+C00783,ROWAN,Moore,  Female ,41.0,chicago,USA,2023-02-16,New
+C00784,Avery,Johnson,Female,35.0,Philadelphia,  USA ,2023-07-29,Regular
+C00785,Alex,Thomas,FEMALE,47.0,  Chicago ,  USA ,2024-04-01,Regular
+C00786,Cameron,Moore,Female,42.0,  Houston ,  USA ,2023-08-13,New
+C00787,SKYLER,garcia,Female,27.0,San Diego,USA,2023-12-18,REGULAR
+C00788,olivia,Moore,male,64.0,New York,USA,2024-04-12,regular
+C00789,jamie,Lee,Female,29.0,Toronto,Canada,2023-08-31,New
+C00790,Morgan,Jones,Female,48.0,Dallas,USA,2023-10-22,New
+C00791,Cameron,DAVIS,Female,22.0,Chicago,USA,2024-08-02,Loyal
+C00792,LIAM,Garcia,  Male ,26.0,San Diego,USA,2024-06-19,Regular
+C00793,Reese,Hall,Male,41.0,NEW YORK,USA,2024-07-04,REGULAR
+C00794,Riley,MARTIN,male,50.0,SEATTLE,USA,2023-04-27,loyal
+C00795,Liam,Jones,Female,55.0,Chicago,USA,2022-11-20,NEW
+C00796,quinn,Walker,Female,26.0,VANCOUVER,canada,2025-03-27,REGULAR
+C00797,riley,Miller,Male,18.0,New York,USA,2024-11-05,Regular
+C00798,Rowan,lewis,Male,28.0,Houston,USA,2024-09-09,Regular
+C00799,Rowan,Brown,Female,39.0,Austin,USA,2022-08-02,new
+C00800,ethan,Davis,  Non-binary ,25.0,houston,usa,2025-04-05,loyal
+C00587,CASEY,Martin,Male,18.0,  London ,united kingdom,2022-11-16,Loyal
+C00767,Emma,Thomas,  Male ,55.0,London,  United Kingdom ,2024-03-27,New
+C00723,Sophia,GARCIA,female,36.0,phoenix,USA,2024-04-09,New
+C00581,rowan,Martinez,Male,52.0,Philadelphia,USA,2022-07-06,Loyal
+C00543,mason,Davis,Male,44.0,chicago,USA,2023-02-18,NEW
+C00648,Morgan,Martinez,FEMALE,35.0,Manchester,UNITED KINGDOM,2024-03-23,regular
+C00209,Rowan,MOORE,Female,53.0,  Austin ,usa,2022-02-17,Regular
+C00732,NOAH,Brown,  Male ,35.0,London,United Kingdom,2022-10-07,Loyal
+C00759,maya,Smith,Male,22.0,Los Angeles,  USA ,2022-07-12,New
+C00189,Jamie,  Miller ,Female,32.0,Los Angeles,USA,2023-09-29,LOYAL
+C00177,Casey,johnson,Male,45.0,London,  United Kingdom ,2022-08-01,  Regular 
+C00211,Cameron,Williams,Male,23.0,Toronto,Canada,2024-07-05,New
+C00269,Morgan,Brown,Female,29.0,chicago,  USA ,2023-02-08,Loyal
+C00123,Parker,williams,Male,45.0,london,United Kingdom,2022-05-23,Regular
+C00092,Morgan,Brown,Male,32.0,San Diego,USA,2025-01-11,  Regular 

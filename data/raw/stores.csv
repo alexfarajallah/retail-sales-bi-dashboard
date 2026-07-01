@@ -1,0 +1,18 @@
+store_id,store_name,city,country,region,opening_date,store_type
+S001,New York Outlet,New York,USA,Northeast,2021-10-13,Outlet
+S002,Boston Outlet,boston,USA,Northeast,2017-12-25,OUTLET
+S003,Chicago Mall,  Chicago ,usa,MIDWEST,2017-06-14,Mall
+S004,  Detroit Mall ,detroit,USA,  Midwest ,2017-11-26,Mall
+S005,Dallas High Street,Dallas,  USA ,,2017-05-15,High Street
+S006,Atlanta High Street,Atlanta,USA,South,2017-09-02,High Street
+S007,  Los Angeles Mall ,Los Angeles,USA,West,2017-04-03,Mall
+S008,seattle mall,SEATTLE,USA,West,2021-08-14,  Mall 
+S009,Toronto Mall,Toronto,Canada,CANADA,2021-01-21,Mall
+S010,Vancouver High Street,vancouver,Canada,Canada,2021-07-16,HIGH STREET
+S011,London Mall,London,UNITED KINGDOM,UK,2023-03-18,mall
+S012,Manchester High Street,manchester,United Kingdom,  UK ,2021-10-06,HIGH STREET
+S013,phoenix mall,Phoenix,USA,Southwest,2017-11-18,MALL
+S014,Denver Outlet,DENVER,USA,WEST,2020-12-26,Outlet
+S015,Online Store,online,Multi-country,Online,2019-08-23,Online
+S008,seattle mall,SEATTLE,USA,West,2021-08-14,  Mall 
+S014,Denver Outlet,DENVER,USA,WEST,2020-12-26,Outlet

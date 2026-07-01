@@ -1,0 +1,15 @@
+-- Data loading is handled by src/build_database.py so the process is repeatable
+-- across operating systems without requiring SQLite shell-specific .import commands.
+--
+-- To rebuild the SQLite database from cleaned CSV files:
+--   python src/build_database.py
+--
+-- The loader creates data/database/retail_sales.db and inserts these tables:
+-- customers, products, stores, orders, order_items, inventory, sales_detail.
+--
+-- Example manual insert pattern:
+-- INSERT INTO customers (
+--     customer_id, first_name, last_name, gender, age, city, country, signup_date, customer_segment
+-- ) VALUES (
+--     'C00001', 'Avery', 'Smith', 'Female', 34, 'New York', 'USA', '2023-05-14', 'Regular'
+-- );
